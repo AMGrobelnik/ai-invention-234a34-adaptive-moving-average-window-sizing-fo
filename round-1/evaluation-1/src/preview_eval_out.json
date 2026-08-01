@@ -1,0 +1,23 @@
+{
+  "metrics_agg": {
+    "mean_naive_mse": 2.0701670811375923,
+    "mean_moving_average_mse": 1.703241202747474,
+    "improvement_percentage": 17.724457206057316
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series",
+      "examples": [
+        {
+          "input": "Series ID: synth_0 (length 150)",
+          "output": "Actual test mean: 0.8156",
+          "metadata_fold": 0,
+          "predict_naive": "-1.0138935503279587",
+          "predict_moving_average": "-0.694119363361951",
+          "eval_naive_mse": 4.592753136844422,
+          "eval_moving_average_mse": 3.5249490690835197
+        }
+      ]
+    }
+  ]
+}

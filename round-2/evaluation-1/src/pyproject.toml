@@ -1,0 +1,16 @@
+[project]
+name = "gen-art-evaluation-1"
+version = "0.1.0"
+description = "Evaluation artifact for adaptive moving average vs fixed and naive forecasts"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==2.5.1",
+    "scipy==1.18.0",
+    "pandas==3.0.5",
+    "matplotlib==3.11.1",
+    "scikit-learn==1.9.0"
+]
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"

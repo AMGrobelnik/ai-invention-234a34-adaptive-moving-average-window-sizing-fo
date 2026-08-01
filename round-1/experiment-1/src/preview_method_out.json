@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_v1",
+      "examples": [
+        {
+          "input": "History: [np.float64(0.497), np.float64(1.155), np.float64(3.156)]",
+          "output": "Actual: 5.096",
+          "metadata_time_index": 3,
+          "predict_moving_average": "Pred: 1.603",
+          "predict_naive": "Pred: 3.156"
+        }
+      ]
+    }
+  ]
+}

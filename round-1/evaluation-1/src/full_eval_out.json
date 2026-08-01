@@ -1,0 +1,464 @@
+{
+  "metrics_agg": {
+    "mean_naive_mse": 2.0701670811375923,
+    "mean_moving_average_mse": 1.703241202747474,
+    "improvement_percentage": 17.724457206057316
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series",
+      "examples": [
+        {
+          "input": "Series ID: synth_0 (length 150)",
+          "output": "Actual test mean: 0.8156",
+          "metadata_fold": 0,
+          "predict_naive": "-1.0138935503279587",
+          "predict_moving_average": "-0.694119363361951",
+          "eval_naive_mse": 4.592753136844422,
+          "eval_moving_average_mse": 3.5249490690835197
+        },
+        {
+          "input": "Series ID: synth_1 (length 150)",
+          "output": "Actual test mean: 0.1416",
+          "metadata_fold": 0,
+          "predict_naive": "0.8426443298533984",
+          "predict_moving_average": "0.9841374601942922",
+          "eval_naive_mse": 0.9645034778063526,
+          "eval_moving_average_mse": 1.1829103099479379
+        },
+        {
+          "input": "Series ID: synth_2 (length 150)",
+          "output": "Actual test mean: 0.3382",
+          "metadata_fold": 0,
+          "predict_naive": "1.0646750510782925",
+          "predict_moving_average": "1.0710239287468997",
+          "eval_naive_mse": 1.0510500097252071,
+          "eval_moving_average_mse": 1.0603143311548617
+        },
+        {
+          "input": "Series ID: synth_3 (length 150)",
+          "output": "Actual test mean: 0.2909",
+          "metadata_fold": 0,
+          "predict_naive": "0.27294793958939556",
+          "predict_moving_average": "0.20743065714501255",
+          "eval_naive_mse": 0.4223123364189567,
+          "eval_moving_average_mse": 0.4289625756986846
+        },
+        {
+          "input": "Series ID: synth_4 (length 150)",
+          "output": "Actual test mean: 0.5717",
+          "metadata_fold": 0,
+          "predict_naive": "0.4411489670154922",
+          "predict_moving_average": "-0.19643103297923767",
+          "eval_naive_mse": 1.0015881736687264,
+          "eval_moving_average_mse": 1.5746224446264014
+        },
+        {
+          "input": "Series ID: synth_5 (length 150)",
+          "output": "Actual test mean: -1.2888",
+          "metadata_fold": 0,
+          "predict_naive": "-1.8422184328450442",
+          "predict_moving_average": "-0.510087302843702",
+          "eval_naive_mse": 1.5746219699034638,
+          "eval_moving_average_mse": 1.8747511804178283
+        },
+        {
+          "input": "Series ID: synth_6 (length 150)",
+          "output": "Actual test mean: 0.3610",
+          "metadata_fold": 0,
+          "predict_naive": "0.9932377454198811",
+          "predict_moving_average": "0.8354777142784181",
+          "eval_naive_mse": 1.1591786476819375,
+          "eval_moving_average_mse": 0.9845886295625699
+        },
+        {
+          "input": "Series ID: synth_7 (length 150)",
+          "output": "Actual test mean: 0.8854",
+          "metadata_fold": 0,
+          "predict_naive": "1.6899816766961329",
+          "predict_moving_average": "1.798608194639032",
+          "eval_naive_mse": 1.4418225338032853,
+          "eval_moving_average_mse": 1.6284196866747458
+        },
+        {
+          "input": "Series ID: synth_8 (length 150)",
+          "output": "Actual test mean: 0.0023",
+          "metadata_fold": 0,
+          "predict_naive": "0.8630822701813604",
+          "predict_moving_average": "0.8514999922347419",
+          "eval_naive_mse": 1.1910161475647507,
+          "eval_moving_average_mse": 1.1712102563734552
+        },
+        {
+          "input": "Series ID: synth_9 (length 150)",
+          "output": "Actual test mean: -0.2718",
+          "metadata_fold": 0,
+          "predict_naive": "0.5168144606333149",
+          "predict_moving_average": "0.49762401507766113",
+          "eval_naive_mse": 1.1026382495280902,
+          "eval_moving_average_mse": 1.0727395844295218
+        },
+        {
+          "input": "Series ID: synth_10 (length 150)",
+          "output": "Actual test mean: 0.6775",
+          "metadata_fold": 0,
+          "predict_naive": "-0.3408277763496604",
+          "predict_moving_average": "-0.38316116488579616",
+          "eval_naive_mse": 1.4370259201448419,
+          "eval_moving_average_mse": 1.5250325626875636
+        },
+        {
+          "input": "Series ID: synth_11 (length 150)",
+          "output": "Actual test mean: -0.4053",
+          "metadata_fold": 0,
+          "predict_naive": "-0.9975069769825244",
+          "predict_moving_average": "-0.47712130203342434",
+          "eval_naive_mse": 1.7347570504951602,
+          "eval_moving_average_mse": 1.3892113804651576
+        },
+        {
+          "input": "Series ID: synth_12 (length 150)",
+          "output": "Actual test mean: -0.1211",
+          "metadata_fold": 0,
+          "predict_naive": "0.6923968447203939",
+          "predict_moving_average": "0.3242688806795907",
+          "eval_naive_mse": 1.4934353577000394,
+          "eval_moving_average_mse": 1.0300222413079538
+        },
+        {
+          "input": "Series ID: synth_13 (length 150)",
+          "output": "Actual test mean: -0.8798",
+          "metadata_fold": 0,
+          "predict_naive": "-1.4269962230515465",
+          "predict_moving_average": "-0.6472169007213125",
+          "eval_naive_mse": 1.9459357259686443,
+          "eval_moving_average_mse": 1.7005615620511394
+        },
+        {
+          "input": "Series ID: synth_14 (length 150)",
+          "output": "Actual test mean: 0.4678",
+          "metadata_fold": 0,
+          "predict_naive": "2.698557696966957",
+          "predict_moving_average": "1.039965218584508",
+          "eval_naive_mse": 6.503933930853976,
+          "eval_moving_average_mse": 1.8551203039941027
+        },
+        {
+          "input": "Series ID: synth_15 (length 150)",
+          "output": "Actual test mean: -0.2426",
+          "metadata_fold": 0,
+          "predict_naive": "0.16272970141081744",
+          "predict_moving_average": "0.38491092188468157",
+          "eval_naive_mse": 1.6741325728410763,
+          "eval_moving_average_mse": 1.903613321503844
+        },
+        {
+          "input": "Series ID: synth_16 (length 150)",
+          "output": "Actual test mean: -0.2100",
+          "metadata_fold": 0,
+          "predict_naive": "0.5752128532532746",
+          "predict_moving_average": "0.3250666856863795",
+          "eval_naive_mse": 1.9486931621416257,
+          "eval_moving_average_mse": 1.6184494291212255
+        },
+        {
+          "input": "Series ID: synth_17 (length 150)",
+          "output": "Actual test mean: 0.3595",
+          "metadata_fold": 0,
+          "predict_naive": "-0.3334374310685708",
+          "predict_moving_average": "-0.4907546299767844",
+          "eval_naive_mse": 1.207631459581075,
+          "eval_moving_average_mse": 1.450409772266556
+        },
+        {
+          "input": "Series ID: synth_18 (length 150)",
+          "output": "Actual test mean: 0.3209",
+          "metadata_fold": 0,
+          "predict_naive": "0.8134373123232199",
+          "predict_moving_average": "0.9526320861955458",
+          "eval_naive_mse": 0.7684973402624036,
+          "eval_moving_average_mse": 0.9249941065312367
+        },
+        {
+          "input": "Series ID: synth_19 (length 150)",
+          "output": "Actual test mean: 0.3811",
+          "metadata_fold": 0,
+          "predict_naive": "-0.8678819854256933",
+          "predict_moving_average": "-0.8923271310301417",
+          "eval_naive_mse": 2.0701628313467717,
+          "eval_moving_average_mse": 2.1318245414583195
+        },
+        {
+          "input": "Series ID: synth_20 (length 150)",
+          "output": "Actual test mean: 0.3877",
+          "metadata_fold": 0,
+          "predict_naive": "-1.3489638955093253",
+          "predict_moving_average": "-0.861011130824353",
+          "eval_naive_mse": 4.731761949109865,
+          "eval_moving_average_mse": 3.27506296399636
+        },
+        {
+          "input": "Series ID: synth_21 (length 150)",
+          "output": "Actual test mean: 0.1854",
+          "metadata_fold": 0,
+          "predict_naive": "-0.06917045303433361",
+          "predict_moving_average": "0.5160616341240142",
+          "eval_naive_mse": 0.5233374672330849,
+          "eval_moving_average_mse": 0.5678677522458587
+        },
+        {
+          "input": "Series ID: synth_22 (length 150)",
+          "output": "Actual test mean: 0.1992",
+          "metadata_fold": 0,
+          "predict_naive": "0.3392171625002604",
+          "predict_moving_average": "0.4088158383615142",
+          "eval_naive_mse": 1.977727854059959,
+          "eval_moving_average_mse": 2.0020614798800356
+        },
+        {
+          "input": "Series ID: synth_23 (length 150)",
+          "output": "Actual test mean: 0.2410",
+          "metadata_fold": 0,
+          "predict_naive": "1.5322810787402843",
+          "predict_moving_average": "0.566426416249614",
+          "eval_naive_mse": 2.905562814186687,
+          "eval_moving_average_mse": 1.3441251330670116
+        },
+        {
+          "input": "Series ID: synth_24 (length 150)",
+          "output": "Actual test mean: 0.2264",
+          "metadata_fold": 0,
+          "predict_naive": "-1.7249029685447892",
+          "predict_moving_average": "-1.5162718548720981",
+          "eval_naive_mse": 4.762951995952113,
+          "eval_moving_average_mse": 3.992284832527094
+        },
+        {
+          "input": "Series ID: synth_25 (length 150)",
+          "output": "Actual test mean: -0.2801",
+          "metadata_fold": 0,
+          "predict_naive": "0.7555218702739968",
+          "predict_moving_average": "0.8066841813709571",
+          "eval_naive_mse": 1.222743798939604,
+          "eval_moving_average_mse": 1.3313270785590394
+        },
+        {
+          "input": "Series ID: synth_26 (length 150)",
+          "output": "Actual test mean: -1.3953",
+          "metadata_fold": 0,
+          "predict_naive": "-1.2744706145550222",
+          "predict_moving_average": "-0.5642852085630888",
+          "eval_naive_mse": 1.2585618924514894,
+          "eval_moving_average_mse": 1.9344959743010726
+        },
+        {
+          "input": "Series ID: synth_27 (length 150)",
+          "output": "Actual test mean: -0.6073",
+          "metadata_fold": 0,
+          "predict_naive": "-0.43407983015191387",
+          "predict_moving_average": "-0.24095486482944214",
+          "eval_naive_mse": 1.4503347386752377,
+          "eval_moving_average_mse": 1.5545359457978343
+        },
+        {
+          "input": "Series ID: synth_28 (length 150)",
+          "output": "Actual test mean: 0.2482",
+          "metadata_fold": 0,
+          "predict_naive": "0.9954827542836514",
+          "predict_moving_average": "0.8255210208980449",
+          "eval_naive_mse": 1.616879382967757,
+          "eval_moving_average_mse": 1.3917350949794105
+        },
+        {
+          "input": "Series ID: synth_29 (length 150)",
+          "output": "Actual test mean: -0.0583",
+          "metadata_fold": 0,
+          "predict_naive": "-2.9781561704011734",
+          "predict_moving_average": "-2.124340656089771",
+          "eval_naive_mse": 9.545111358706013,
+          "eval_moving_average_mse": 5.288012709605347
+        },
+        {
+          "input": "Series ID: synth_30 (length 150)",
+          "output": "Actual test mean: -0.1622",
+          "metadata_fold": 0,
+          "predict_naive": "-0.8757101797039128",
+          "predict_moving_average": "-0.5299604431424524",
+          "eval_naive_mse": 1.0947782063281268,
+          "eval_moving_average_mse": 0.7208972458684237
+        },
+        {
+          "input": "Series ID: synth_31 (length 150)",
+          "output": "Actual test mean: -0.6365",
+          "metadata_fold": 0,
+          "predict_naive": "-1.8929296458309406",
+          "predict_moving_average": "-1.1721322353307466",
+          "eval_naive_mse": 3.38757346861285,
+          "eval_moving_average_mse": 2.0959145319337282
+        },
+        {
+          "input": "Series ID: synth_32 (length 150)",
+          "output": "Actual test mean: 0.8881",
+          "metadata_fold": 0,
+          "predict_naive": "-1.3467801021338062",
+          "predict_moving_average": "-1.538952036712437",
+          "eval_naive_mse": 6.380849912611234,
+          "eval_moving_average_mse": 7.2767520621909565
+        },
+        {
+          "input": "Series ID: synth_33 (length 150)",
+          "output": "Actual test mean: 0.5295",
+          "metadata_fold": 0,
+          "predict_naive": "1.806603820934356",
+          "predict_moving_average": "1.4535282921075972",
+          "eval_naive_mse": 2.458404016993012,
+          "eval_moving_average_mse": 1.681250655274854
+        },
+        {
+          "input": "Series ID: synth_34 (length 150)",
+          "output": "Actual test mean: -0.2819",
+          "metadata_fold": 0,
+          "predict_naive": "-0.680541496046532",
+          "predict_moving_average": "-1.0780734269960195",
+          "eval_naive_mse": 0.9600922778855602,
+          "eval_moving_average_mse": 1.4350885850147581
+        },
+        {
+          "input": "Series ID: synth_35 (length 150)",
+          "output": "Actual test mean: 0.2990",
+          "metadata_fold": 0,
+          "predict_naive": "0.1967883091896854",
+          "predict_moving_average": "0.3089762452688179",
+          "eval_naive_mse": 0.4849278645345477,
+          "eval_moving_average_mse": 0.4745743483142764
+        },
+        {
+          "input": "Series ID: synth_36 (length 150)",
+          "output": "Actual test mean: -0.1675",
+          "metadata_fold": 0,
+          "predict_naive": "-0.6637438338644251",
+          "predict_moving_average": "-0.7192561564560324",
+          "eval_naive_mse": 0.7707673167376091,
+          "eval_moving_average_mse": 0.8289437142514773
+        },
+        {
+          "input": "Series ID: synth_37 (length 150)",
+          "output": "Actual test mean: -1.1915",
+          "metadata_fold": 0,
+          "predict_naive": "-0.31363388250772783",
+          "predict_moving_average": "-0.43769946308821756",
+          "eval_naive_mse": 0.8797463628007288,
+          "eval_moving_average_mse": 0.6773019796526426
+        },
+        {
+          "input": "Series ID: synth_38 (length 150)",
+          "output": "Actual test mean: 0.2582",
+          "metadata_fold": 0,
+          "predict_naive": "0.8548541278354009",
+          "predict_moving_average": "0.27476625558864226",
+          "eval_naive_mse": 1.965841869681719,
+          "eval_moving_average_mse": 1.6100810798848249
+        },
+        {
+          "input": "Series ID: synth_39 (length 150)",
+          "output": "Actual test mean: 0.0373",
+          "metadata_fold": 0,
+          "predict_naive": "1.5725622358321272",
+          "predict_moving_average": "0.7097611337444523",
+          "eval_naive_mse": 3.377919784419654,
+          "eval_moving_average_mse": 1.4731457176415967
+        },
+        {
+          "input": "Series ID: synth_40 (length 150)",
+          "output": "Actual test mean: 0.6159",
+          "metadata_fold": 0,
+          "predict_naive": "-0.5937641799103744",
+          "predict_moving_average": "-0.6711381832818916",
+          "eval_naive_mse": 2.133767912852072,
+          "eval_moving_average_mse": 2.3269425896420857
+        },
+        {
+          "input": "Series ID: synth_41 (length 150)",
+          "output": "Actual test mean: 0.0234",
+          "metadata_fold": 0,
+          "predict_naive": "0.23480791898831554",
+          "predict_moving_average": "0.30847184394108196",
+          "eval_naive_mse": 0.18790639722043914,
+          "eval_moving_average_mse": 0.2244794493533767
+        },
+        {
+          "input": "Series ID: synth_42 (length 150)",
+          "output": "Actual test mean: -0.3576",
+          "metadata_fold": 0,
+          "predict_naive": "-1.4142309997577294",
+          "predict_moving_average": "-0.8279118274255105",
+          "eval_naive_mse": 1.8608907135834318,
+          "eval_moving_average_mse": 0.9656617128073793
+        },
+        {
+          "input": "Series ID: synth_43 (length 150)",
+          "output": "Actual test mean: 0.3788",
+          "metadata_fold": 0,
+          "predict_naive": "0.7974633088986458",
+          "predict_moving_average": "0.92403674243209",
+          "eval_naive_mse": 0.907633408769735,
+          "eval_moving_average_mse": 1.0296258174937314
+        },
+        {
+          "input": "Series ID: synth_44 (length 150)",
+          "output": "Actual test mean: 0.4606",
+          "metadata_fold": 0,
+          "predict_naive": "-1.5398087068906416",
+          "predict_moving_average": "0.13235016441538705",
+          "eval_naive_mse": 5.186003155077822,
+          "eval_moving_average_mse": 1.29226813772508
+        },
+        {
+          "input": "Series ID: synth_45 (length 150)",
+          "output": "Actual test mean: -0.2169",
+          "metadata_fold": 0,
+          "predict_naive": "-0.1842832830393487",
+          "predict_moving_average": "-1.284928754528195",
+          "eval_naive_mse": 1.3466382880499368,
+          "eval_moving_average_mse": 2.4861826358920243
+        },
+        {
+          "input": "Series ID: synth_46 (length 150)",
+          "output": "Actual test mean: 0.3598",
+          "metadata_fold": 0,
+          "predict_naive": "0.3026060670118258",
+          "predict_moving_average": "1.2672125677178214",
+          "eval_naive_mse": 1.4945331577688696,
+          "eval_moving_average_mse": 2.314600347665912
+        },
+        {
+          "input": "Series ID: synth_47 (length 150)",
+          "output": "Actual test mean: -0.1382",
+          "metadata_fold": 0,
+          "predict_naive": "0.5932447731049498",
+          "predict_moving_average": "0.5255881575170669",
+          "eval_naive_mse": 1.077960386932955,
+          "eval_moving_average_mse": 0.983566064746861
+        },
+        {
+          "input": "Series ID: synth_48 (length 150)",
+          "output": "Actual test mean: 0.0819",
+          "metadata_fold": 0,
+          "predict_naive": "0.7445089489620779",
+          "predict_moving_average": "0.8676944828325358",
+          "eval_naive_mse": 0.5207562136399599,
+          "eval_moving_average_mse": 0.6991872005995059
+        },
+        {
+          "input": "Series ID: synth_49 (length 150)",
+          "output": "Actual test mean: -0.3515",
+          "metadata_fold": 0,
+          "predict_naive": "0.29369519682687906",
+          "predict_moving_average": "0.3674965429136936",
+          "eval_naive_mse": 1.7507000558167347,
+          "eval_moving_average_mse": 1.8513800071045035
+        }
+      ]
+    }
+  ]
+}

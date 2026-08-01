@@ -1,0 +1,1792 @@
+{
+  "metrics_agg": {
+    "moving_average_MSE": 4.227664609137055,
+    "moving_average_RMSE": 2.0561285487870293,
+    "moving_average_MAE": 1.7696243654822335,
+    "naive_MSE": 2.605181979695432,
+    "naive_RMSE": 1.6140576134994165,
+    "naive_MAE": 1.3182741116751266,
+    "paired_t_test_p_value": 1.1979844926063486e-11,
+    "wilcoxon_signed_rank_p_value": 1.8650965708342697e-10
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_v1",
+      "examples": [
+        {
+          "input": "History: [np.float64(0.497), np.float64(1.155), np.float64(3.156)]",
+          "output": "Actual: 5.096",
+          "metadata_time_index": 3,
+          "predict_moving_average": "Pred: 1.603",
+          "predict_naive": "Pred: 3.156",
+          "eval_moving_average_mae": 3.4930000000000003,
+          "eval_naive_mae": 1.94
+        },
+        {
+          "input": "History: [np.float64(1.155), np.float64(3.156), np.float64(5.096)]",
+          "output": "Actual: 4.187",
+          "metadata_time_index": 4,
+          "predict_moving_average": "Pred: 3.136",
+          "predict_naive": "Pred: 5.096",
+          "eval_moving_average_mae": 1.0510000000000002,
+          "eval_naive_mae": 0.9089999999999998
+        },
+        {
+          "input": "History: [np.float64(3.156), np.float64(5.096), np.float64(4.187)]",
+          "output": "Actual: 4.771",
+          "metadata_time_index": 5,
+          "predict_moving_average": "Pred: 4.147",
+          "predict_naive": "Pred: 4.187",
+          "eval_moving_average_mae": 0.6239999999999997,
+          "eval_naive_mae": 0.5839999999999996
+        },
+        {
+          "input": "History: [np.float64(5.096), np.float64(4.187), np.float64(4.771)]",
+          "output": "Actual: 6.869",
+          "metadata_time_index": 6,
+          "predict_moving_average": "Pred: 4.685",
+          "predict_naive": "Pred: 4.771",
+          "eval_moving_average_mae": 2.184,
+          "eval_naive_mae": 2.098
+        },
+        {
+          "input": "History: [np.float64(4.187), np.float64(4.771), np.float64(6.869)]",
+          "output": "Actual: 6.029",
+          "metadata_time_index": 7,
+          "predict_moving_average": "Pred: 5.276",
+          "predict_naive": "Pred: 6.869",
+          "eval_moving_average_mae": 0.7530000000000001,
+          "eval_naive_mae": 0.8399999999999999
+        },
+        {
+          "input": "History: [np.float64(4.771), np.float64(6.869), np.float64(6.029)]",
+          "output": "Actual: 4.455",
+          "metadata_time_index": 8,
+          "predict_moving_average": "Pred: 5.89",
+          "predict_naive": "Pred: 6.029",
+          "eval_moving_average_mae": 1.4349999999999996,
+          "eval_naive_mae": 1.5739999999999998
+        },
+        {
+          "input": "History: [np.float64(6.869), np.float64(6.029), np.float64(4.455)]",
+          "output": "Actual: 4.845",
+          "metadata_time_index": 9,
+          "predict_moving_average": "Pred: 5.784",
+          "predict_naive": "Pred: 4.455",
+          "eval_moving_average_mae": 0.9390000000000001,
+          "eval_naive_mae": 0.3899999999999997
+        },
+        {
+          "input": "History: [np.float64(6.029), np.float64(4.455), np.float64(4.845)]",
+          "output": "Actual: 2.976",
+          "metadata_time_index": 10,
+          "predict_moving_average": "Pred: 5.11",
+          "predict_naive": "Pred: 4.845",
+          "eval_moving_average_mae": 2.1340000000000003,
+          "eval_naive_mae": 1.8689999999999998
+        },
+        {
+          "input": "History: [np.float64(4.455), np.float64(4.845), np.float64(2.976)]",
+          "output": "Actual: 1.925",
+          "metadata_time_index": 11,
+          "predict_moving_average": "Pred: 4.092",
+          "predict_naive": "Pred: 2.976",
+          "eval_moving_average_mae": 2.167,
+          "eval_naive_mae": 1.051
+        },
+        {
+          "input": "History: [np.float64(4.845), np.float64(2.976), np.float64(1.925)]",
+          "output": "Actual: 1.469",
+          "metadata_time_index": 12,
+          "predict_moving_average": "Pred: 3.249",
+          "predict_naive": "Pred: 1.925",
+          "eval_moving_average_mae": 1.78,
+          "eval_naive_mae": 0.45599999999999996
+        },
+        {
+          "input": "History: [np.float64(2.976), np.float64(1.925), np.float64(1.469)]",
+          "output": "Actual: -1.89",
+          "metadata_time_index": 13,
+          "predict_moving_average": "Pred: 2.123",
+          "predict_naive": "Pred: 1.469",
+          "eval_moving_average_mae": 4.013,
+          "eval_naive_mae": 3.359
+        },
+        {
+          "input": "History: [np.float64(1.925), np.float64(1.469), np.float64(-1.89)]",
+          "output": "Actual: -2.866",
+          "metadata_time_index": 14,
+          "predict_moving_average": "Pred: 0.501",
+          "predict_naive": "Pred: -1.89",
+          "eval_moving_average_mae": 3.367,
+          "eval_naive_mae": 0.9760000000000002
+        },
+        {
+          "input": "History: [np.float64(1.469), np.float64(-1.89), np.float64(-2.866)]",
+          "output": "Actual: -2.751",
+          "metadata_time_index": 15,
+          "predict_moving_average": "Pred: -1.096",
+          "predict_naive": "Pred: -2.866",
+          "eval_moving_average_mae": 1.6549999999999998,
+          "eval_naive_mae": 0.11500000000000021
+        },
+        {
+          "input": "History: [np.float64(-1.89), np.float64(-2.866), np.float64(-2.751)]",
+          "output": "Actual: -4.065",
+          "metadata_time_index": 16,
+          "predict_moving_average": "Pred: -2.502",
+          "predict_naive": "Pred: -2.751",
+          "eval_moving_average_mae": 1.5630000000000006,
+          "eval_naive_mae": 1.3140000000000005
+        },
+        {
+          "input": "History: [np.float64(-2.866), np.float64(-2.751), np.float64(-4.065)]",
+          "output": "Actual: -3.36",
+          "metadata_time_index": 17,
+          "predict_moving_average": "Pred: -3.227",
+          "predict_naive": "Pred: -4.065",
+          "eval_moving_average_mae": 0.133,
+          "eval_naive_mae": 0.7050000000000005
+        },
+        {
+          "input": "History: [np.float64(-2.751), np.float64(-4.065), np.float64(-3.36)]",
+          "output": "Actual: -4.919",
+          "metadata_time_index": 18,
+          "predict_moving_average": "Pred: -3.392",
+          "predict_naive": "Pred: -3.36",
+          "eval_moving_average_mae": 1.5269999999999997,
+          "eval_naive_mae": 1.5589999999999997
+        },
+        {
+          "input": "History: [np.float64(-4.065), np.float64(-3.36), np.float64(-4.919)]",
+          "output": "Actual: -5.452",
+          "metadata_time_index": 19,
+          "predict_moving_average": "Pred: -4.115",
+          "predict_naive": "Pred: -4.919",
+          "eval_moving_average_mae": 1.3369999999999997,
+          "eval_naive_mae": 0.5330000000000004
+        },
+        {
+          "input": "History: [np.float64(-3.36), np.float64(-4.919), np.float64(-5.452)]",
+          "output": "Actual: -2.29",
+          "metadata_time_index": 20,
+          "predict_moving_average": "Pred: -4.577",
+          "predict_naive": "Pred: -5.452",
+          "eval_moving_average_mae": 2.287,
+          "eval_naive_mae": 3.162
+        },
+        {
+          "input": "History: [np.float64(-4.919), np.float64(-5.452), np.float64(-2.29)]",
+          "output": "Actual: -3.397",
+          "metadata_time_index": 21,
+          "predict_moving_average": "Pred: -4.221",
+          "predict_naive": "Pred: -2.29",
+          "eval_moving_average_mae": 0.8240000000000003,
+          "eval_naive_mae": 1.1069999999999998
+        },
+        {
+          "input": "History: [np.float64(-5.452), np.float64(-2.29), np.float64(-3.397)]",
+          "output": "Actual: -2.255",
+          "metadata_time_index": 22,
+          "predict_moving_average": "Pred: -3.713",
+          "predict_naive": "Pred: -3.397",
+          "eval_moving_average_mae": 1.4580000000000002,
+          "eval_naive_mae": 1.142
+        },
+        {
+          "input": "History: [np.float64(-2.29), np.float64(-3.397), np.float64(-2.255)]",
+          "output": "Actual: -2.684",
+          "metadata_time_index": 23,
+          "predict_moving_average": "Pred: -2.647",
+          "predict_naive": "Pred: -2.255",
+          "eval_moving_average_mae": 0.037000000000000366,
+          "eval_naive_mae": 0.42900000000000027
+        },
+        {
+          "input": "History: [np.float64(-3.397), np.float64(-2.255), np.float64(-2.684)]",
+          "output": "Actual: -0.588",
+          "metadata_time_index": 24,
+          "predict_moving_average": "Pred: -2.779",
+          "predict_naive": "Pred: -2.684",
+          "eval_moving_average_mae": 2.191,
+          "eval_naive_mae": 2.096
+        },
+        {
+          "input": "History: [np.float64(-2.255), np.float64(-2.684), np.float64(-0.588)]",
+          "output": "Actual: 1.361",
+          "metadata_time_index": 25,
+          "predict_moving_average": "Pred: -1.842",
+          "predict_naive": "Pred: -0.588",
+          "eval_moving_average_mae": 3.2030000000000003,
+          "eval_naive_mae": 1.9489999999999998
+        },
+        {
+          "input": "History: [np.float64(-2.684), np.float64(-0.588), np.float64(1.361)]",
+          "output": "Actual: 1.392",
+          "metadata_time_index": 26,
+          "predict_moving_average": "Pred: -0.637",
+          "predict_naive": "Pred: 1.361",
+          "eval_moving_average_mae": 2.029,
+          "eval_naive_mae": 0.030999999999999917
+        },
+        {
+          "input": "History: [np.float64(-0.588), np.float64(1.361), np.float64(1.392)]",
+          "output": "Actual: 4.134",
+          "metadata_time_index": 27,
+          "predict_moving_average": "Pred: 0.722",
+          "predict_naive": "Pred: 1.392",
+          "eval_moving_average_mae": 3.4120000000000004,
+          "eval_naive_mae": 2.7420000000000004
+        },
+        {
+          "input": "History: [np.float64(1.361), np.float64(1.392), np.float64(4.134)]",
+          "output": "Actual: 4.222",
+          "metadata_time_index": 28,
+          "predict_moving_average": "Pred: 2.296",
+          "predict_naive": "Pred: 4.134",
+          "eval_moving_average_mae": 1.9260000000000006,
+          "eval_naive_mae": 0.08800000000000008
+        },
+        {
+          "input": "History: [np.float64(1.392), np.float64(4.134), np.float64(4.222)]",
+          "output": "Actual: 5.38",
+          "metadata_time_index": 29,
+          "predict_moving_average": "Pred: 3.25",
+          "predict_naive": "Pred: 4.222",
+          "eval_moving_average_mae": 2.13,
+          "eval_naive_mae": 1.1579999999999995
+        },
+        {
+          "input": "History: [np.float64(4.134), np.float64(4.222), np.float64(5.38)]",
+          "output": "Actual: 5.654",
+          "metadata_time_index": 30,
+          "predict_moving_average": "Pred: 4.579",
+          "predict_naive": "Pred: 5.38",
+          "eval_moving_average_mae": 1.0750000000000002,
+          "eval_naive_mae": 0.274
+        },
+        {
+          "input": "History: [np.float64(4.222), np.float64(5.38), np.float64(5.654)]",
+          "output": "Actual: 8.392",
+          "metadata_time_index": 31,
+          "predict_moving_average": "Pred: 5.085",
+          "predict_naive": "Pred: 5.654",
+          "eval_moving_average_mae": 3.3069999999999995,
+          "eval_naive_mae": 2.7379999999999995
+        },
+        {
+          "input": "History: [np.float64(5.38), np.float64(5.654), np.float64(8.392)]",
+          "output": "Actual: 6.498",
+          "metadata_time_index": 32,
+          "predict_moving_average": "Pred: 6.475",
+          "predict_naive": "Pred: 8.392",
+          "eval_moving_average_mae": 0.023000000000000576,
+          "eval_naive_mae": 1.8939999999999992
+        },
+        {
+          "input": "History: [np.float64(5.654), np.float64(8.392), np.float64(6.498)]",
+          "output": "Actual: 5.116",
+          "metadata_time_index": 33,
+          "predict_moving_average": "Pred: 6.848",
+          "predict_naive": "Pred: 6.498",
+          "eval_moving_average_mae": 1.7320000000000002,
+          "eval_naive_mae": 1.3820000000000006
+        },
+        {
+          "input": "History: [np.float64(8.392), np.float64(6.498), np.float64(5.116)]",
+          "output": "Actual: 6.375",
+          "metadata_time_index": 34,
+          "predict_moving_average": "Pred: 6.669",
+          "predict_naive": "Pred: 5.116",
+          "eval_moving_average_mae": 0.2939999999999996,
+          "eval_naive_mae": 1.2590000000000003
+        },
+        {
+          "input": "History: [np.float64(6.498), np.float64(5.116), np.float64(6.375)]",
+          "output": "Actual: 3.468",
+          "metadata_time_index": 35,
+          "predict_moving_average": "Pred: 5.996",
+          "predict_naive": "Pred: 6.375",
+          "eval_moving_average_mae": 2.5280000000000005,
+          "eval_naive_mae": 2.907
+        },
+        {
+          "input": "History: [np.float64(5.116), np.float64(6.375), np.float64(3.468)]",
+          "output": "Actual: 3.849",
+          "metadata_time_index": 36,
+          "predict_moving_average": "Pred: 4.987",
+          "predict_naive": "Pred: 3.468",
+          "eval_moving_average_mae": 1.138,
+          "eval_naive_mae": 0.3810000000000002
+        },
+        {
+          "input": "History: [np.float64(6.375), np.float64(3.468), np.float64(3.849)]",
+          "output": "Actual: 0.517",
+          "metadata_time_index": 37,
+          "predict_moving_average": "Pred: 4.564",
+          "predict_naive": "Pred: 3.849",
+          "eval_moving_average_mae": 4.047,
+          "eval_naive_mae": 3.3320000000000003
+        },
+        {
+          "input": "History: [np.float64(3.468), np.float64(3.849), np.float64(0.517)]",
+          "output": "Actual: -0.055",
+          "metadata_time_index": 38,
+          "predict_moving_average": "Pred: 2.612",
+          "predict_naive": "Pred: 0.517",
+          "eval_moving_average_mae": 2.6670000000000003,
+          "eval_naive_mae": 0.5720000000000001
+        },
+        {
+          "input": "History: [np.float64(3.849), np.float64(0.517), np.float64(-0.055)]",
+          "output": "Actual: 0.306",
+          "metadata_time_index": 39,
+          "predict_moving_average": "Pred: 1.437",
+          "predict_naive": "Pred: -0.055",
+          "eval_moving_average_mae": 1.131,
+          "eval_naive_mae": 0.361
+        },
+        {
+          "input": "History: [np.float64(0.517), np.float64(-0.055), np.float64(0.306)]",
+          "output": "Actual: -0.2",
+          "metadata_time_index": 40,
+          "predict_moving_average": "Pred: 0.256",
+          "predict_naive": "Pred: 0.306",
+          "eval_moving_average_mae": 0.456,
+          "eval_naive_mae": 0.506
+        },
+        {
+          "input": "History: [np.float64(-0.055), np.float64(0.306), np.float64(-0.2)]",
+          "output": "Actual: -1.631",
+          "metadata_time_index": 41,
+          "predict_moving_average": "Pred: 0.017",
+          "predict_naive": "Pred: -0.2",
+          "eval_moving_average_mae": 1.648,
+          "eval_naive_mae": 1.431
+        },
+        {
+          "input": "History: [np.float64(0.306), np.float64(-0.2), np.float64(-1.631)]",
+          "output": "Actual: -2.54",
+          "metadata_time_index": 42,
+          "predict_moving_average": "Pred: -0.508",
+          "predict_naive": "Pred: -1.631",
+          "eval_moving_average_mae": 2.032,
+          "eval_naive_mae": 0.909
+        },
+        {
+          "input": "History: [np.float64(-0.2), np.float64(-1.631), np.float64(-2.54)]",
+          "output": "Actual: -3.063",
+          "metadata_time_index": 43,
+          "predict_moving_average": "Pred: -1.457",
+          "predict_naive": "Pred: -2.54",
+          "eval_moving_average_mae": 1.606,
+          "eval_naive_mae": 0.5230000000000001
+        },
+        {
+          "input": "History: [np.float64(-1.631), np.float64(-2.54), np.float64(-3.063)]",
+          "output": "Actual: -4.269",
+          "metadata_time_index": 44,
+          "predict_moving_average": "Pred: -2.411",
+          "predict_naive": "Pred: -3.063",
+          "eval_moving_average_mae": 1.858,
+          "eval_naive_mae": 1.206
+        },
+        {
+          "input": "History: [np.float64(-2.54), np.float64(-3.063), np.float64(-4.269)]",
+          "output": "Actual: -3.225",
+          "metadata_time_index": 45,
+          "predict_moving_average": "Pred: -3.29",
+          "predict_naive": "Pred: -4.269",
+          "eval_moving_average_mae": 0.06499999999999995,
+          "eval_naive_mae": 1.044
+        },
+        {
+          "input": "History: [np.float64(-3.063), np.float64(-4.269), np.float64(-3.225)]",
+          "output": "Actual: -2.382",
+          "metadata_time_index": 46,
+          "predict_moving_average": "Pred: -3.519",
+          "predict_naive": "Pred: -3.225",
+          "eval_moving_average_mae": 1.137,
+          "eval_naive_mae": 0.843
+        },
+        {
+          "input": "History: [np.float64(-4.269), np.float64(-3.225), np.float64(-2.382)]",
+          "output": "Actual: -0.016",
+          "metadata_time_index": 47,
+          "predict_moving_average": "Pred: -3.292",
+          "predict_naive": "Pred: -2.382",
+          "eval_moving_average_mae": 3.276,
+          "eval_naive_mae": 2.366
+        },
+        {
+          "input": "History: [np.float64(-3.225), np.float64(-2.382), np.float64(-0.016)]",
+          "output": "Actual: 0.335",
+          "metadata_time_index": 48,
+          "predict_moving_average": "Pred: -1.874",
+          "predict_naive": "Pred: -0.016",
+          "eval_moving_average_mae": 2.209,
+          "eval_naive_mae": 0.35100000000000003
+        },
+        {
+          "input": "History: [np.float64(-2.382), np.float64(-0.016), np.float64(0.335)]",
+          "output": "Actual: -0.556",
+          "metadata_time_index": 49,
+          "predict_moving_average": "Pred: -0.688",
+          "predict_naive": "Pred: 0.335",
+          "eval_moving_average_mae": 0.1319999999999999,
+          "eval_naive_mae": 0.891
+        },
+        {
+          "input": "History: [np.float64(-0.016), np.float64(0.335), np.float64(-0.556)]",
+          "output": "Actual: 2.824",
+          "metadata_time_index": 50,
+          "predict_moving_average": "Pred: -0.079",
+          "predict_naive": "Pred: -0.556",
+          "eval_moving_average_mae": 2.903,
+          "eval_naive_mae": 3.38
+        },
+        {
+          "input": "History: [np.float64(0.335), np.float64(-0.556), np.float64(2.824)]",
+          "output": "Actual: 3.408",
+          "metadata_time_index": 51,
+          "predict_moving_average": "Pred: 0.867",
+          "predict_naive": "Pred: 2.824",
+          "eval_moving_average_mae": 2.541,
+          "eval_naive_mae": 0.5840000000000001
+        },
+        {
+          "input": "History: [np.float64(-0.556), np.float64(2.824), np.float64(3.408)]",
+          "output": "Actual: 4.332",
+          "metadata_time_index": 52,
+          "predict_moving_average": "Pred: 1.892",
+          "predict_naive": "Pred: 3.408",
+          "eval_moving_average_mae": 2.44,
+          "eval_naive_mae": 0.9239999999999999
+        },
+        {
+          "input": "History: [np.float64(2.824), np.float64(3.408), np.float64(4.332)]",
+          "output": "Actual: 6.684",
+          "metadata_time_index": 53,
+          "predict_moving_average": "Pred: 3.521",
+          "predict_naive": "Pred: 4.332",
+          "eval_moving_average_mae": 3.1630000000000003,
+          "eval_naive_mae": 2.3520000000000003
+        },
+        {
+          "input": "History: [np.float64(3.408), np.float64(4.332), np.float64(6.684)]",
+          "output": "Actual: 7.953",
+          "metadata_time_index": 54,
+          "predict_moving_average": "Pred: 4.808",
+          "predict_naive": "Pred: 6.684",
+          "eval_moving_average_mae": 3.1450000000000005,
+          "eval_naive_mae": 1.2690000000000001
+        },
+        {
+          "input": "History: [np.float64(4.332), np.float64(6.684), np.float64(7.953)]",
+          "output": "Actual: 8.437",
+          "metadata_time_index": 55,
+          "predict_moving_average": "Pred: 6.323",
+          "predict_naive": "Pred: 7.953",
+          "eval_moving_average_mae": 2.113999999999999,
+          "eval_naive_mae": 0.4839999999999991
+        },
+        {
+          "input": "History: [np.float64(6.684), np.float64(7.953), np.float64(8.437)]",
+          "output": "Actual: 6.951",
+          "metadata_time_index": 56,
+          "predict_moving_average": "Pred: 7.691",
+          "predict_naive": "Pred: 8.437",
+          "eval_moving_average_mae": 0.7400000000000002,
+          "eval_naive_mae": 1.4859999999999998
+        },
+        {
+          "input": "History: [np.float64(7.953), np.float64(8.437), np.float64(6.951)]",
+          "output": "Actual: 7.452",
+          "metadata_time_index": 57,
+          "predict_moving_average": "Pred: 7.78",
+          "predict_naive": "Pred: 6.951",
+          "eval_moving_average_mae": 0.3280000000000003,
+          "eval_naive_mae": 0.5010000000000003
+        },
+        {
+          "input": "History: [np.float64(8.437), np.float64(6.951), np.float64(7.452)]",
+          "output": "Actual: 7.755",
+          "metadata_time_index": 58,
+          "predict_moving_average": "Pred: 7.613",
+          "predict_naive": "Pred: 7.452",
+          "eval_moving_average_mae": 0.14199999999999946,
+          "eval_naive_mae": 0.30299999999999994
+        },
+        {
+          "input": "History: [np.float64(6.951), np.float64(7.452), np.float64(7.755)]",
+          "output": "Actual: 7.778",
+          "metadata_time_index": 59,
+          "predict_moving_average": "Pred: 7.386",
+          "predict_naive": "Pred: 7.755",
+          "eval_moving_average_mae": 0.39199999999999946,
+          "eval_naive_mae": 0.022999999999999687
+        },
+        {
+          "input": "History: [np.float64(7.452), np.float64(7.755), np.float64(7.778)]",
+          "output": "Actual: 5.46",
+          "metadata_time_index": 60,
+          "predict_moving_average": "Pred: 7.662",
+          "predict_naive": "Pred: 7.778",
+          "eval_moving_average_mae": 2.202,
+          "eval_naive_mae": 2.3179999999999996
+        },
+        {
+          "input": "History: [np.float64(7.755), np.float64(7.778), np.float64(5.46)]",
+          "output": "Actual: 4.705",
+          "metadata_time_index": 61,
+          "predict_moving_average": "Pred: 6.998",
+          "predict_naive": "Pred: 5.46",
+          "eval_moving_average_mae": 2.293,
+          "eval_naive_mae": 0.7549999999999999
+        },
+        {
+          "input": "History: [np.float64(7.778), np.float64(5.46), np.float64(4.705)]",
+          "output": "Actual: 2.62",
+          "metadata_time_index": 62,
+          "predict_moving_average": "Pred: 5.981",
+          "predict_naive": "Pred: 4.705",
+          "eval_moving_average_mae": 3.3609999999999998,
+          "eval_naive_mae": 2.085
+        },
+        {
+          "input": "History: [np.float64(5.46), np.float64(4.705), np.float64(2.62)]",
+          "output": "Actual: 1.327",
+          "metadata_time_index": 63,
+          "predict_moving_average": "Pred: 4.262",
+          "predict_naive": "Pred: 2.62",
+          "eval_moving_average_mae": 2.9349999999999996,
+          "eval_naive_mae": 1.2930000000000001
+        },
+        {
+          "input": "History: [np.float64(4.705), np.float64(2.62), np.float64(1.327)]",
+          "output": "Actual: 2.172",
+          "metadata_time_index": 64,
+          "predict_moving_average": "Pred: 2.884",
+          "predict_naive": "Pred: 1.327",
+          "eval_moving_average_mae": 0.7119999999999997,
+          "eval_naive_mae": 0.8450000000000002
+        },
+        {
+          "input": "History: [np.float64(2.62), np.float64(1.327), np.float64(2.172)]",
+          "output": "Actual: 1.667",
+          "metadata_time_index": 65,
+          "predict_moving_average": "Pred: 2.04",
+          "predict_naive": "Pred: 2.172",
+          "eval_moving_average_mae": 0.373,
+          "eval_naive_mae": 0.5050000000000001
+        },
+        {
+          "input": "History: [np.float64(1.327), np.float64(2.172), np.float64(1.667)]",
+          "output": "Actual: -0.625",
+          "metadata_time_index": 66,
+          "predict_moving_average": "Pred: 1.722",
+          "predict_naive": "Pred: 1.667",
+          "eval_moving_average_mae": 2.347,
+          "eval_naive_mae": 2.292
+        },
+        {
+          "input": "History: [np.float64(2.172), np.float64(1.667), np.float64(-0.625)]",
+          "output": "Actual: -0.171",
+          "metadata_time_index": 67,
+          "predict_moving_average": "Pred: 1.072",
+          "predict_naive": "Pred: -0.625",
+          "eval_moving_average_mae": 1.243,
+          "eval_naive_mae": 0.45399999999999996
+        },
+        {
+          "input": "History: [np.float64(1.667), np.float64(-0.625), np.float64(-0.171)]",
+          "output": "Actual: -1.15",
+          "metadata_time_index": 68,
+          "predict_moving_average": "Pred: 0.291",
+          "predict_naive": "Pred: -0.171",
+          "eval_moving_average_mae": 1.4409999999999998,
+          "eval_naive_mae": 0.9789999999999999
+        },
+        {
+          "input": "History: [np.float64(-0.625), np.float64(-0.171), np.float64(-1.15)]",
+          "output": "Actual: -2.185",
+          "metadata_time_index": 69,
+          "predict_moving_average": "Pred: -0.648",
+          "predict_naive": "Pred: -1.15",
+          "eval_moving_average_mae": 1.537,
+          "eval_naive_mae": 1.0350000000000001
+        },
+        {
+          "input": "History: [np.float64(-0.171), np.float64(-1.15), np.float64(-2.185)]",
+          "output": "Actual: -0.894",
+          "metadata_time_index": 70,
+          "predict_moving_average": "Pred: -1.169",
+          "predict_naive": "Pred: -2.185",
+          "eval_moving_average_mae": 0.275,
+          "eval_naive_mae": 1.291
+        },
+        {
+          "input": "History: [np.float64(-1.15), np.float64(-2.185), np.float64(-0.894)]",
+          "output": "Actual: 0.866",
+          "metadata_time_index": 71,
+          "predict_moving_average": "Pred: -1.41",
+          "predict_naive": "Pred: -0.894",
+          "eval_moving_average_mae": 2.276,
+          "eval_naive_mae": 1.76
+        },
+        {
+          "input": "History: [np.float64(-2.185), np.float64(-0.894), np.float64(0.866)]",
+          "output": "Actual: 0.141",
+          "metadata_time_index": 72,
+          "predict_moving_average": "Pred: -0.738",
+          "predict_naive": "Pred: 0.866",
+          "eval_moving_average_mae": 0.879,
+          "eval_naive_mae": 0.725
+        },
+        {
+          "input": "History: [np.float64(-0.894), np.float64(0.866), np.float64(0.141)]",
+          "output": "Actual: 2.806",
+          "metadata_time_index": 73,
+          "predict_moving_average": "Pred: 0.038",
+          "predict_naive": "Pred: 0.141",
+          "eval_moving_average_mae": 2.7680000000000002,
+          "eval_naive_mae": 2.665
+        },
+        {
+          "input": "History: [np.float64(0.866), np.float64(0.141), np.float64(2.806)]",
+          "output": "Actual: -0.163",
+          "metadata_time_index": 74,
+          "predict_moving_average": "Pred: 1.271",
+          "predict_naive": "Pred: 2.806",
+          "eval_moving_average_mae": 1.434,
+          "eval_naive_mae": 2.969
+        },
+        {
+          "input": "History: [np.float64(0.141), np.float64(2.806), np.float64(-0.163)]",
+          "output": "Actual: 4.572",
+          "metadata_time_index": 75,
+          "predict_moving_average": "Pred: 0.928",
+          "predict_naive": "Pred: -0.163",
+          "eval_moving_average_mae": 3.644,
+          "eval_naive_mae": 4.735
+        },
+        {
+          "input": "History: [np.float64(2.806), np.float64(-0.163), np.float64(4.572)]",
+          "output": "Actual: 5.13",
+          "metadata_time_index": 76,
+          "predict_moving_average": "Pred: 2.405",
+          "predict_naive": "Pred: 4.572",
+          "eval_moving_average_mae": 2.725,
+          "eval_naive_mae": 0.5579999999999998
+        },
+        {
+          "input": "History: [np.float64(-0.163), np.float64(4.572), np.float64(5.13)]",
+          "output": "Actual: 5.96",
+          "metadata_time_index": 77,
+          "predict_moving_average": "Pred: 3.18",
+          "predict_naive": "Pred: 5.13",
+          "eval_moving_average_mae": 2.78,
+          "eval_naive_mae": 0.8300000000000001
+        },
+        {
+          "input": "History: [np.float64(4.572), np.float64(5.13), np.float64(5.96)]",
+          "output": "Actual: 7.414",
+          "metadata_time_index": 78,
+          "predict_moving_average": "Pred: 5.221",
+          "predict_naive": "Pred: 5.96",
+          "eval_moving_average_mae": 2.1929999999999996,
+          "eval_naive_mae": 1.4539999999999997
+        },
+        {
+          "input": "History: [np.float64(5.13), np.float64(5.96), np.float64(7.414)]",
+          "output": "Actual: 6.184",
+          "metadata_time_index": 79,
+          "predict_moving_average": "Pred: 6.168",
+          "predict_naive": "Pred: 7.414",
+          "eval_moving_average_mae": 0.016000000000000014,
+          "eval_naive_mae": 1.2299999999999995
+        },
+        {
+          "input": "History: [np.float64(5.96), np.float64(7.414), np.float64(6.184)]",
+          "output": "Actual: 8.536",
+          "metadata_time_index": 80,
+          "predict_moving_average": "Pred: 6.519",
+          "predict_naive": "Pred: 6.184",
+          "eval_moving_average_mae": 2.0169999999999995,
+          "eval_naive_mae": 2.3519999999999994
+        },
+        {
+          "input": "History: [np.float64(7.414), np.float64(6.184), np.float64(8.536)]",
+          "output": "Actual: 9.397",
+          "metadata_time_index": 81,
+          "predict_moving_average": "Pred: 7.378",
+          "predict_naive": "Pred: 8.536",
+          "eval_moving_average_mae": 2.019,
+          "eval_naive_mae": 0.8610000000000007
+        },
+        {
+          "input": "History: [np.float64(6.184), np.float64(8.536), np.float64(9.397)]",
+          "output": "Actual: 10.489",
+          "metadata_time_index": 82,
+          "predict_moving_average": "Pred: 8.039",
+          "predict_naive": "Pred: 9.397",
+          "eval_moving_average_mae": 2.450000000000001,
+          "eval_naive_mae": 1.0920000000000005
+        },
+        {
+          "input": "History: [np.float64(8.536), np.float64(9.397), np.float64(10.489)]",
+          "output": "Actual: 8.156",
+          "metadata_time_index": 83,
+          "predict_moving_average": "Pred: 9.474",
+          "predict_naive": "Pred: 10.489",
+          "eval_moving_average_mae": 1.3179999999999996,
+          "eval_naive_mae": 2.333
+        },
+        {
+          "input": "History: [np.float64(9.397), np.float64(10.489), np.float64(8.156)]",
+          "output": "Actual: 7.244",
+          "metadata_time_index": 84,
+          "predict_moving_average": "Pred: 9.347",
+          "predict_naive": "Pred: 8.156",
+          "eval_moving_average_mae": 2.1029999999999998,
+          "eval_naive_mae": 0.9120000000000008
+        },
+        {
+          "input": "History: [np.float64(10.489), np.float64(8.156), np.float64(7.244)]",
+          "output": "Actual: 6.687",
+          "metadata_time_index": 85,
+          "predict_moving_average": "Pred: 8.63",
+          "predict_naive": "Pred: 7.244",
+          "eval_moving_average_mae": 1.9430000000000005,
+          "eval_naive_mae": 0.5569999999999995
+        },
+        {
+          "input": "History: [np.float64(8.156), np.float64(7.244), np.float64(6.687)]",
+          "output": "Actual: 7.056",
+          "metadata_time_index": 86,
+          "predict_moving_average": "Pred: 7.362",
+          "predict_naive": "Pred: 6.687",
+          "eval_moving_average_mae": 0.30600000000000005,
+          "eval_naive_mae": 0.3689999999999998
+        },
+        {
+          "input": "History: [np.float64(7.244), np.float64(6.687), np.float64(7.056)]",
+          "output": "Actual: 5.305",
+          "metadata_time_index": 87,
+          "predict_moving_average": "Pred: 6.996",
+          "predict_naive": "Pred: 7.056",
+          "eval_moving_average_mae": 1.6910000000000007,
+          "eval_naive_mae": 1.7510000000000003
+        },
+        {
+          "input": "History: [np.float64(6.687), np.float64(7.056), np.float64(5.305)]",
+          "output": "Actual: 3.244",
+          "metadata_time_index": 88,
+          "predict_moving_average": "Pred: 6.35",
+          "predict_naive": "Pred: 5.305",
+          "eval_moving_average_mae": 3.1059999999999994,
+          "eval_naive_mae": 2.0609999999999995
+        },
+        {
+          "input": "History: [np.float64(7.056), np.float64(5.305), np.float64(3.244)]",
+          "output": "Actual: 3.123",
+          "metadata_time_index": 89,
+          "predict_moving_average": "Pred: 5.202",
+          "predict_naive": "Pred: 3.244",
+          "eval_moving_average_mae": 2.0789999999999997,
+          "eval_naive_mae": 0.121
+        },
+        {
+          "input": "History: [np.float64(5.305), np.float64(3.244), np.float64(3.123)]",
+          "output": "Actual: 1.658",
+          "metadata_time_index": 90,
+          "predict_moving_average": "Pred: 3.891",
+          "predict_naive": "Pred: 3.123",
+          "eval_moving_average_mae": 2.233,
+          "eval_naive_mae": 1.4650000000000003
+        },
+        {
+          "input": "History: [np.float64(3.244), np.float64(3.123), np.float64(1.658)]",
+          "output": "Actual: 1.666",
+          "metadata_time_index": 91,
+          "predict_moving_average": "Pred: 2.675",
+          "predict_naive": "Pred: 1.658",
+          "eval_moving_average_mae": 1.009,
+          "eval_naive_mae": 0.008000000000000007
+        },
+        {
+          "input": "History: [np.float64(3.123), np.float64(1.658), np.float64(1.666)]",
+          "output": "Actual: -0.626",
+          "metadata_time_index": 92,
+          "predict_moving_average": "Pred: 2.149",
+          "predict_naive": "Pred: 1.666",
+          "eval_moving_average_mae": 2.775,
+          "eval_naive_mae": 2.292
+        },
+        {
+          "input": "History: [np.float64(1.658), np.float64(1.666), np.float64(-0.626)]",
+          "output": "Actual: -0.589",
+          "metadata_time_index": 93,
+          "predict_moving_average": "Pred: 0.899",
+          "predict_naive": "Pred: -0.626",
+          "eval_moving_average_mae": 1.488,
+          "eval_naive_mae": 0.03700000000000003
+        },
+        {
+          "input": "History: [np.float64(1.666), np.float64(-0.626), np.float64(-0.589)]",
+          "output": "Actual: -0.682",
+          "metadata_time_index": 94,
+          "predict_moving_average": "Pred: 0.15",
+          "predict_naive": "Pred: -0.589",
+          "eval_moving_average_mae": 0.8320000000000001,
+          "eval_naive_mae": 0.09300000000000008
+        },
+        {
+          "input": "History: [np.float64(-0.626), np.float64(-0.589), np.float64(-0.682)]",
+          "output": "Actual: -1.469",
+          "metadata_time_index": 95,
+          "predict_moving_average": "Pred: -0.633",
+          "predict_naive": "Pred: -0.682",
+          "eval_moving_average_mae": 0.8360000000000001,
+          "eval_naive_mae": 0.787
+        },
+        {
+          "input": "History: [np.float64(-0.589), np.float64(-0.682), np.float64(-1.469)]",
+          "output": "Actual: 0.874",
+          "metadata_time_index": 96,
+          "predict_moving_average": "Pred: -0.913",
+          "predict_naive": "Pred: -1.469",
+          "eval_moving_average_mae": 1.787,
+          "eval_naive_mae": 2.343
+        },
+        {
+          "input": "History: [np.float64(-0.682), np.float64(-1.469), np.float64(0.874)]",
+          "output": "Actual: 1.688",
+          "metadata_time_index": 97,
+          "predict_moving_average": "Pred: -0.426",
+          "predict_naive": "Pred: 0.874",
+          "eval_moving_average_mae": 2.114,
+          "eval_naive_mae": 0.814
+        },
+        {
+          "input": "History: [np.float64(-1.469), np.float64(0.874), np.float64(1.688)]",
+          "output": "Actual: 2.496",
+          "metadata_time_index": 98,
+          "predict_moving_average": "Pred: 0.365",
+          "predict_naive": "Pred: 1.688",
+          "eval_moving_average_mae": 2.1310000000000002,
+          "eval_naive_mae": 0.808
+        },
+        {
+          "input": "History: [np.float64(0.874), np.float64(1.688), np.float64(2.496)]",
+          "output": "Actual: 3.472",
+          "metadata_time_index": 99,
+          "predict_moving_average": "Pred: 1.686",
+          "predict_naive": "Pred: 2.496",
+          "eval_moving_average_mae": 1.786,
+          "eval_naive_mae": 0.976
+        },
+        {
+          "input": "History: [np.float64(1.688), np.float64(2.496), np.float64(3.472)]",
+          "output": "Actual: 3.585",
+          "metadata_time_index": 100,
+          "predict_moving_average": "Pred: 2.552",
+          "predict_naive": "Pred: 3.472",
+          "eval_moving_average_mae": 1.033,
+          "eval_naive_mae": 0.11299999999999999
+        },
+        {
+          "input": "History: [np.float64(2.496), np.float64(3.472), np.float64(3.585)]",
+          "output": "Actual: 5.873",
+          "metadata_time_index": 101,
+          "predict_moving_average": "Pred: 3.184",
+          "predict_naive": "Pred: 3.585",
+          "eval_moving_average_mae": 2.689,
+          "eval_naive_mae": 2.2880000000000003
+        },
+        {
+          "input": "History: [np.float64(3.472), np.float64(3.585), np.float64(5.873)]",
+          "output": "Actual: 7.166",
+          "metadata_time_index": 102,
+          "predict_moving_average": "Pred: 4.31",
+          "predict_naive": "Pred: 5.873",
+          "eval_moving_average_mae": 2.8560000000000008,
+          "eval_naive_mae": 1.2930000000000001
+        },
+        {
+          "input": "History: [np.float64(3.585), np.float64(5.873), np.float64(7.166)]",
+          "output": "Actual: 7.77",
+          "metadata_time_index": 103,
+          "predict_moving_average": "Pred: 5.541",
+          "predict_naive": "Pred: 7.166",
+          "eval_moving_average_mae": 2.228999999999999,
+          "eval_naive_mae": 0.6039999999999992
+        },
+        {
+          "input": "History: [np.float64(5.873), np.float64(7.166), np.float64(7.77)]",
+          "output": "Actual: 9.26",
+          "metadata_time_index": 104,
+          "predict_moving_average": "Pred: 6.936",
+          "predict_naive": "Pred: 7.77",
+          "eval_moving_average_mae": 2.324,
+          "eval_naive_mae": 1.4900000000000002
+        },
+        {
+          "input": "History: [np.float64(7.166), np.float64(7.77), np.float64(9.26)]",
+          "output": "Actual: 10.409",
+          "metadata_time_index": 105,
+          "predict_moving_average": "Pred: 8.066",
+          "predict_naive": "Pred: 9.26",
+          "eval_moving_average_mae": 2.343,
+          "eval_naive_mae": 1.149000000000001
+        },
+        {
+          "input": "History: [np.float64(7.77), np.float64(9.26), np.float64(10.409)]",
+          "output": "Actual: 12.176",
+          "metadata_time_index": 106,
+          "predict_moving_average": "Pred: 9.147",
+          "predict_naive": "Pred: 10.409",
+          "eval_moving_average_mae": 3.029,
+          "eval_naive_mae": 1.7669999999999995
+        },
+        {
+          "input": "History: [np.float64(9.26), np.float64(10.409), np.float64(12.176)]",
+          "output": "Actual: 10.436",
+          "metadata_time_index": 107,
+          "predict_moving_average": "Pred: 10.615",
+          "predict_naive": "Pred: 12.176",
+          "eval_moving_average_mae": 0.17900000000000027,
+          "eval_naive_mae": 1.7400000000000002
+        },
+        {
+          "input": "History: [np.float64(10.409), np.float64(12.176), np.float64(10.436)]",
+          "output": "Actual: 10.182",
+          "metadata_time_index": 108,
+          "predict_moving_average": "Pred: 11.007",
+          "predict_naive": "Pred: 10.436",
+          "eval_moving_average_mae": 0.8249999999999993,
+          "eval_naive_mae": 0.25399999999999956
+        },
+        {
+          "input": "History: [np.float64(12.176), np.float64(10.436), np.float64(10.182)]",
+          "output": "Actual: 9.228",
+          "metadata_time_index": 109,
+          "predict_moving_average": "Pred: 10.931",
+          "predict_naive": "Pred: 10.182",
+          "eval_moving_average_mae": 1.7029999999999994,
+          "eval_naive_mae": 0.9540000000000006
+        },
+        {
+          "input": "History: [np.float64(10.436), np.float64(10.182), np.float64(9.228)]",
+          "output": "Actual: 6.52",
+          "metadata_time_index": 110,
+          "predict_moving_average": "Pred: 9.949",
+          "predict_naive": "Pred: 9.228",
+          "eval_moving_average_mae": 3.4290000000000003,
+          "eval_naive_mae": 2.708
+        },
+        {
+          "input": "History: [np.float64(10.182), np.float64(9.228), np.float64(6.52)]",
+          "output": "Actual: 7.364",
+          "metadata_time_index": 111,
+          "predict_moving_average": "Pred: 8.643",
+          "predict_naive": "Pred: 6.52",
+          "eval_moving_average_mae": 1.2790000000000008,
+          "eval_naive_mae": 0.8440000000000003
+        },
+        {
+          "input": "History: [np.float64(9.228), np.float64(6.52), np.float64(7.364)]",
+          "output": "Actual: 6.287",
+          "metadata_time_index": 112,
+          "predict_moving_average": "Pred: 7.704",
+          "predict_naive": "Pred: 7.364",
+          "eval_moving_average_mae": 1.4169999999999998,
+          "eval_naive_mae": 1.077
+        },
+        {
+          "input": "History: [np.float64(6.52), np.float64(7.364), np.float64(6.287)]",
+          "output": "Actual: 7.487",
+          "metadata_time_index": 113,
+          "predict_moving_average": "Pred: 6.724",
+          "predict_naive": "Pred: 6.287",
+          "eval_moving_average_mae": 0.7629999999999999,
+          "eval_naive_mae": 1.2000000000000002
+        },
+        {
+          "input": "History: [np.float64(7.364), np.float64(6.287), np.float64(7.487)]",
+          "output": "Actual: 3.667",
+          "metadata_time_index": 114,
+          "predict_moving_average": "Pred: 7.046",
+          "predict_naive": "Pred: 7.487",
+          "eval_moving_average_mae": 3.3790000000000004,
+          "eval_naive_mae": 3.8200000000000003
+        },
+        {
+          "input": "History: [np.float64(6.287), np.float64(7.487), np.float64(3.667)]",
+          "output": "Actual: 3.113",
+          "metadata_time_index": 115,
+          "predict_moving_average": "Pred: 5.813",
+          "predict_naive": "Pred: 3.667",
+          "eval_moving_average_mae": 2.6999999999999997,
+          "eval_naive_mae": 0.5539999999999998
+        },
+        {
+          "input": "History: [np.float64(7.487), np.float64(3.667), np.float64(3.113)]",
+          "output": "Actual: 1.913",
+          "metadata_time_index": 116,
+          "predict_moving_average": "Pred: 4.755",
+          "predict_naive": "Pred: 3.113",
+          "eval_moving_average_mae": 2.8419999999999996,
+          "eval_naive_mae": 1.2
+        },
+        {
+          "input": "History: [np.float64(3.667), np.float64(3.113), np.float64(1.913)]",
+          "output": "Actual: 0.157",
+          "metadata_time_index": 117,
+          "predict_moving_average": "Pred: 2.897",
+          "predict_naive": "Pred: 1.913",
+          "eval_moving_average_mae": 2.7399999999999998,
+          "eval_naive_mae": 1.756
+        },
+        {
+          "input": "History: [np.float64(3.113), np.float64(1.913), np.float64(0.157)]",
+          "output": "Actual: 2.131",
+          "metadata_time_index": 118,
+          "predict_moving_average": "Pred: 1.728",
+          "predict_naive": "Pred: 0.157",
+          "eval_moving_average_mae": 0.4029999999999998,
+          "eval_naive_mae": 1.9739999999999998
+        },
+        {
+          "input": "History: [np.float64(1.913), np.float64(0.157), np.float64(2.131)]",
+          "output": "Actual: 1.712",
+          "metadata_time_index": 119,
+          "predict_moving_average": "Pred: 1.4",
+          "predict_naive": "Pred: 2.131",
+          "eval_moving_average_mae": 0.31200000000000006,
+          "eval_naive_mae": 0.4189999999999998
+        },
+        {
+          "input": "History: [np.float64(0.157), np.float64(2.131), np.float64(1.712)]",
+          "output": "Actual: 2.036",
+          "metadata_time_index": 120,
+          "predict_moving_average": "Pred: 1.333",
+          "predict_naive": "Pred: 1.712",
+          "eval_moving_average_mae": 0.7030000000000001,
+          "eval_naive_mae": 0.32400000000000007
+        },
+        {
+          "input": "History: [np.float64(2.131), np.float64(1.712), np.float64(2.036)]",
+          "output": "Actual: 0.919",
+          "metadata_time_index": 121,
+          "predict_moving_average": "Pred: 1.96",
+          "predict_naive": "Pred: 2.036",
+          "eval_moving_average_mae": 1.041,
+          "eval_naive_mae": 1.117
+        },
+        {
+          "input": "History: [np.float64(1.712), np.float64(2.036), np.float64(0.919)]",
+          "output": "Actual: 4.08",
+          "metadata_time_index": 122,
+          "predict_moving_average": "Pred: 1.556",
+          "predict_naive": "Pred: 0.919",
+          "eval_moving_average_mae": 2.524,
+          "eval_naive_mae": 3.161
+        },
+        {
+          "input": "History: [np.float64(2.036), np.float64(0.919), np.float64(4.08)]",
+          "output": "Actual: 2.339",
+          "metadata_time_index": 123,
+          "predict_moving_average": "Pred: 2.345",
+          "predict_naive": "Pred: 4.08",
+          "eval_moving_average_mae": 0.006000000000000227,
+          "eval_naive_mae": 1.741
+        },
+        {
+          "input": "History: [np.float64(0.919), np.float64(4.08), np.float64(2.339)]",
+          "output": "Actual: 5.543",
+          "metadata_time_index": 124,
+          "predict_moving_average": "Pred: 2.446",
+          "predict_naive": "Pred: 2.339",
+          "eval_moving_average_mae": 3.097,
+          "eval_naive_mae": 3.204
+        },
+        {
+          "input": "History: [np.float64(4.08), np.float64(2.339), np.float64(5.543)]",
+          "output": "Actual: 8.44",
+          "metadata_time_index": 125,
+          "predict_moving_average": "Pred: 3.988",
+          "predict_naive": "Pred: 5.543",
+          "eval_moving_average_mae": 4.452,
+          "eval_naive_mae": 2.8969999999999994
+        },
+        {
+          "input": "History: [np.float64(2.339), np.float64(5.543), np.float64(8.44)]",
+          "output": "Actual: 6.553",
+          "metadata_time_index": 126,
+          "predict_moving_average": "Pred: 5.441",
+          "predict_naive": "Pred: 8.44",
+          "eval_moving_average_mae": 1.112,
+          "eval_naive_mae": 1.8869999999999996
+        },
+        {
+          "input": "History: [np.float64(5.543), np.float64(8.44), np.float64(6.553)]",
+          "output": "Actual: 8.192",
+          "metadata_time_index": 127,
+          "predict_moving_average": "Pred: 6.846",
+          "predict_naive": "Pred: 6.553",
+          "eval_moving_average_mae": 1.346,
+          "eval_naive_mae": 1.6390000000000002
+        },
+        {
+          "input": "History: [np.float64(8.44), np.float64(6.553), np.float64(8.192)]",
+          "output": "Actual: 9.922",
+          "metadata_time_index": 128,
+          "predict_moving_average": "Pred: 7.729",
+          "predict_naive": "Pred: 8.192",
+          "eval_moving_average_mae": 2.1930000000000005,
+          "eval_naive_mae": 1.7300000000000004
+        },
+        {
+          "input": "History: [np.float64(6.553), np.float64(8.192), np.float64(9.922)]",
+          "output": "Actual: 10.168",
+          "metadata_time_index": 129,
+          "predict_moving_average": "Pred: 8.223",
+          "predict_naive": "Pred: 9.922",
+          "eval_moving_average_mae": 1.9449999999999985,
+          "eval_naive_mae": 0.24599999999999866
+        },
+        {
+          "input": "History: [np.float64(8.192), np.float64(9.922), np.float64(10.168)]",
+          "output": "Actual: 9.705",
+          "metadata_time_index": 130,
+          "predict_moving_average": "Pred: 9.428",
+          "predict_naive": "Pred: 10.168",
+          "eval_moving_average_mae": 0.27699999999999925,
+          "eval_naive_mae": 0.4629999999999992
+        },
+        {
+          "input": "History: [np.float64(9.922), np.float64(10.168), np.float64(9.705)]",
+          "output": "Actual: 11.609",
+          "metadata_time_index": 131,
+          "predict_moving_average": "Pred: 9.932",
+          "predict_naive": "Pred: 9.705",
+          "eval_moving_average_mae": 1.6769999999999996,
+          "eval_naive_mae": 1.904
+        },
+        {
+          "input": "History: [np.float64(10.168), np.float64(9.705), np.float64(11.609)]",
+          "output": "Actual: 10.449",
+          "metadata_time_index": 132,
+          "predict_moving_average": "Pred: 10.494",
+          "predict_naive": "Pred: 11.609",
+          "eval_moving_average_mae": 0.04499999999999993,
+          "eval_naive_mae": 1.1600000000000001
+        },
+        {
+          "input": "History: [np.float64(9.705), np.float64(11.609), np.float64(10.449)]",
+          "output": "Actual: 11.648",
+          "metadata_time_index": 133,
+          "predict_moving_average": "Pred: 10.587",
+          "predict_naive": "Pred: 10.449",
+          "eval_moving_average_mae": 1.061,
+          "eval_naive_mae": 1.1989999999999998
+        },
+        {
+          "input": "History: [np.float64(11.609), np.float64(10.449), np.float64(11.648)]",
+          "output": "Actual: 9.633",
+          "metadata_time_index": 134,
+          "predict_moving_average": "Pred: 11.235",
+          "predict_naive": "Pred: 11.648",
+          "eval_moving_average_mae": 1.6020000000000003,
+          "eval_naive_mae": 2.0150000000000006
+        },
+        {
+          "input": "History: [np.float64(10.449), np.float64(11.648), np.float64(9.633)]",
+          "output": "Actual: 11.239",
+          "metadata_time_index": 135,
+          "predict_moving_average": "Pred: 10.577",
+          "predict_naive": "Pred: 9.633",
+          "eval_moving_average_mae": 0.6620000000000008,
+          "eval_naive_mae": 1.6060000000000016
+        },
+        {
+          "input": "History: [np.float64(11.648), np.float64(9.633), np.float64(11.239)]",
+          "output": "Actual: 7.857",
+          "metadata_time_index": 136,
+          "predict_moving_average": "Pred: 10.84",
+          "predict_naive": "Pred: 11.239",
+          "eval_moving_average_mae": 2.9829999999999997,
+          "eval_naive_mae": 3.3820000000000006
+        },
+        {
+          "input": "History: [np.float64(9.633), np.float64(11.239), np.float64(7.857)]",
+          "output": "Actual: 7.155",
+          "metadata_time_index": 137,
+          "predict_moving_average": "Pred: 9.576",
+          "predict_naive": "Pred: 7.857",
+          "eval_moving_average_mae": 2.4210000000000003,
+          "eval_naive_mae": 0.702
+        },
+        {
+          "input": "History: [np.float64(11.239), np.float64(7.857), np.float64(7.155)]",
+          "output": "Actual: 7.087",
+          "metadata_time_index": 138,
+          "predict_moving_average": "Pred: 8.75",
+          "predict_naive": "Pred: 7.155",
+          "eval_moving_average_mae": 1.6630000000000003,
+          "eval_naive_mae": 0.0680000000000005
+        },
+        {
+          "input": "History: [np.float64(7.857), np.float64(7.155), np.float64(7.087)]",
+          "output": "Actual: 3.879",
+          "metadata_time_index": 139,
+          "predict_moving_average": "Pred: 7.366",
+          "predict_naive": "Pred: 7.087",
+          "eval_moving_average_mae": 3.4869999999999997,
+          "eval_naive_mae": 3.2079999999999997
+        },
+        {
+          "input": "History: [np.float64(7.155), np.float64(7.087), np.float64(3.879)]",
+          "output": "Actual: 4.289",
+          "metadata_time_index": 140,
+          "predict_moving_average": "Pred: 6.04",
+          "predict_naive": "Pred: 3.879",
+          "eval_moving_average_mae": 1.7510000000000003,
+          "eval_naive_mae": 0.4099999999999997
+        },
+        {
+          "input": "History: [np.float64(7.087), np.float64(3.879), np.float64(4.289)]",
+          "output": "Actual: 4.505",
+          "metadata_time_index": 141,
+          "predict_moving_average": "Pred: 5.085",
+          "predict_naive": "Pred: 4.289",
+          "eval_moving_average_mae": 0.5800000000000001,
+          "eval_naive_mae": 0.2160000000000002
+        },
+        {
+          "input": "History: [np.float64(3.879), np.float64(4.289), np.float64(4.505)]",
+          "output": "Actual: 0.968",
+          "metadata_time_index": 142,
+          "predict_moving_average": "Pred: 4.224",
+          "predict_naive": "Pred: 4.505",
+          "eval_moving_average_mae": 3.2560000000000002,
+          "eval_naive_mae": 3.537
+        },
+        {
+          "input": "History: [np.float64(4.289), np.float64(4.505), np.float64(0.968)]",
+          "output": "Actual: 2.423",
+          "metadata_time_index": 143,
+          "predict_moving_average": "Pred: 3.254",
+          "predict_naive": "Pred: 0.968",
+          "eval_moving_average_mae": 0.831,
+          "eval_naive_mae": 1.455
+        },
+        {
+          "input": "History: [np.float64(4.505), np.float64(0.968), np.float64(2.423)]",
+          "output": "Actual: 2.47",
+          "metadata_time_index": 144,
+          "predict_moving_average": "Pred: 2.632",
+          "predict_naive": "Pred: 2.423",
+          "eval_moving_average_mae": 0.16199999999999992,
+          "eval_naive_mae": 0.04700000000000015
+        },
+        {
+          "input": "History: [np.float64(0.968), np.float64(2.423), np.float64(2.47)]",
+          "output": "Actual: 3.277",
+          "metadata_time_index": 145,
+          "predict_moving_average": "Pred: 1.954",
+          "predict_naive": "Pred: 2.47",
+          "eval_moving_average_mae": 1.3230000000000002,
+          "eval_naive_mae": 0.8069999999999999
+        },
+        {
+          "input": "History: [np.float64(2.423), np.float64(2.47), np.float64(3.277)]",
+          "output": "Actual: 1.841",
+          "metadata_time_index": 146,
+          "predict_moving_average": "Pred: 2.723",
+          "predict_naive": "Pred: 3.277",
+          "eval_moving_average_mae": 0.8819999999999999,
+          "eval_naive_mae": 1.4360000000000002
+        },
+        {
+          "input": "History: [np.float64(2.47), np.float64(3.277), np.float64(1.841)]",
+          "output": "Actual: 2.607",
+          "metadata_time_index": 147,
+          "predict_moving_average": "Pred: 2.529",
+          "predict_naive": "Pred: 1.841",
+          "eval_moving_average_mae": 0.07800000000000029,
+          "eval_naive_mae": 0.7660000000000002
+        },
+        {
+          "input": "History: [np.float64(3.277), np.float64(1.841), np.float64(2.607)]",
+          "output": "Actual: 5.513",
+          "metadata_time_index": 148,
+          "predict_moving_average": "Pred: 2.575",
+          "predict_naive": "Pred: 2.607",
+          "eval_moving_average_mae": 2.9379999999999997,
+          "eval_naive_mae": 2.9059999999999997
+        },
+        {
+          "input": "History: [np.float64(1.841), np.float64(2.607), np.float64(5.513)]",
+          "output": "Actual: 6.504",
+          "metadata_time_index": 149,
+          "predict_moving_average": "Pred: 3.32",
+          "predict_naive": "Pred: 5.513",
+          "eval_moving_average_mae": 3.1839999999999997,
+          "eval_naive_mae": 0.9909999999999997
+        },
+        {
+          "input": "History: [np.float64(2.607), np.float64(5.513), np.float64(6.504)]",
+          "output": "Actual: 7.75",
+          "metadata_time_index": 150,
+          "predict_moving_average": "Pred: 4.875",
+          "predict_naive": "Pred: 6.504",
+          "eval_moving_average_mae": 2.875,
+          "eval_naive_mae": 1.2460000000000004
+        },
+        {
+          "input": "History: [np.float64(5.513), np.float64(6.504), np.float64(7.75)]",
+          "output": "Actual: 9.14",
+          "metadata_time_index": 151,
+          "predict_moving_average": "Pred: 6.589",
+          "predict_naive": "Pred: 7.75",
+          "eval_moving_average_mae": 2.551,
+          "eval_naive_mae": 1.3900000000000006
+        },
+        {
+          "input": "History: [np.float64(6.504), np.float64(7.75), np.float64(9.14)]",
+          "output": "Actual: 9.329",
+          "metadata_time_index": 152,
+          "predict_moving_average": "Pred: 7.798",
+          "predict_naive": "Pred: 9.14",
+          "eval_moving_average_mae": 1.5310000000000006,
+          "eval_naive_mae": 0.18900000000000006
+        },
+        {
+          "input": "History: [np.float64(7.75), np.float64(9.14), np.float64(9.329)]",
+          "output": "Actual: 11.305",
+          "metadata_time_index": 153,
+          "predict_moving_average": "Pred: 8.74",
+          "predict_naive": "Pred: 9.329",
+          "eval_moving_average_mae": 2.5649999999999995,
+          "eval_naive_mae": 1.975999999999999
+        },
+        {
+          "input": "History: [np.float64(9.14), np.float64(9.329), np.float64(11.305)]",
+          "output": "Actual: 12.215",
+          "metadata_time_index": 154,
+          "predict_moving_average": "Pred: 9.925",
+          "predict_naive": "Pred: 11.305",
+          "eval_moving_average_mae": 2.289999999999999,
+          "eval_naive_mae": 0.9100000000000001
+        },
+        {
+          "input": "History: [np.float64(9.329), np.float64(11.305), np.float64(12.215)]",
+          "output": "Actual: 11.791",
+          "metadata_time_index": 155,
+          "predict_moving_average": "Pred: 10.949",
+          "predict_naive": "Pred: 12.215",
+          "eval_moving_average_mae": 0.8420000000000005,
+          "eval_naive_mae": 0.4239999999999995
+        },
+        {
+          "input": "History: [np.float64(11.305), np.float64(12.215), np.float64(11.791)]",
+          "output": "Actual: 14.656",
+          "metadata_time_index": 156,
+          "predict_moving_average": "Pred: 11.77",
+          "predict_naive": "Pred: 11.791",
+          "eval_moving_average_mae": 2.886000000000001,
+          "eval_naive_mae": 2.865
+        },
+        {
+          "input": "History: [np.float64(12.215), np.float64(11.791), np.float64(14.656)]",
+          "output": "Actual: 13.235",
+          "metadata_time_index": 157,
+          "predict_moving_average": "Pred: 12.887",
+          "predict_naive": "Pred: 14.656",
+          "eval_moving_average_mae": 0.347999999999999,
+          "eval_naive_mae": 1.4210000000000012
+        },
+        {
+          "input": "History: [np.float64(11.791), np.float64(14.656), np.float64(13.235)]",
+          "output": "Actual: 11.233",
+          "metadata_time_index": 158,
+          "predict_moving_average": "Pred: 13.227",
+          "predict_naive": "Pred: 13.235",
+          "eval_moving_average_mae": 1.9939999999999998,
+          "eval_naive_mae": 2.001999999999999
+        },
+        {
+          "input": "History: [np.float64(14.656), np.float64(13.235), np.float64(11.233)]",
+          "output": "Actual: 12.459",
+          "metadata_time_index": 159,
+          "predict_moving_average": "Pred: 13.041",
+          "predict_naive": "Pred: 11.233",
+          "eval_moving_average_mae": 0.5820000000000007,
+          "eval_naive_mae": 1.225999999999999
+        },
+        {
+          "input": "History: [np.float64(13.235), np.float64(11.233), np.float64(12.459)]",
+          "output": "Actual: 9.964",
+          "metadata_time_index": 160,
+          "predict_moving_average": "Pred: 12.309",
+          "predict_naive": "Pred: 12.459",
+          "eval_moving_average_mae": 2.344999999999999,
+          "eval_naive_mae": 2.494999999999999
+        },
+        {
+          "input": "History: [np.float64(11.233), np.float64(12.459), np.float64(9.964)]",
+          "output": "Actual: 10.678",
+          "metadata_time_index": 161,
+          "predict_moving_average": "Pred: 11.219",
+          "predict_naive": "Pred: 9.964",
+          "eval_moving_average_mae": 0.5409999999999986,
+          "eval_naive_mae": 0.7140000000000004
+        },
+        {
+          "input": "History: [np.float64(12.459), np.float64(9.964), np.float64(10.678)]",
+          "output": "Actual: 9.885",
+          "metadata_time_index": 162,
+          "predict_moving_average": "Pred: 11.034",
+          "predict_naive": "Pred: 10.678",
+          "eval_moving_average_mae": 1.149000000000001,
+          "eval_naive_mae": 0.793000000000001
+        },
+        {
+          "input": "History: [np.float64(9.964), np.float64(10.678), np.float64(9.885)]",
+          "output": "Actual: 6.703",
+          "metadata_time_index": 163,
+          "predict_moving_average": "Pred: 10.176",
+          "predict_naive": "Pred: 9.885",
+          "eval_moving_average_mae": 3.473,
+          "eval_naive_mae": 3.1819999999999995
+        },
+        {
+          "input": "History: [np.float64(10.678), np.float64(9.885), np.float64(6.703)]",
+          "output": "Actual: 7.323",
+          "metadata_time_index": 164,
+          "predict_moving_average": "Pred: 9.089",
+          "predict_naive": "Pred: 6.703",
+          "eval_moving_average_mae": 1.766,
+          "eval_naive_mae": 0.6200000000000001
+        },
+        {
+          "input": "History: [np.float64(9.885), np.float64(6.703), np.float64(7.323)]",
+          "output": "Actual: 5.724",
+          "metadata_time_index": 165,
+          "predict_moving_average": "Pred: 7.97",
+          "predict_naive": "Pred: 7.323",
+          "eval_moving_average_mae": 2.2459999999999996,
+          "eval_naive_mae": 1.5990000000000002
+        },
+        {
+          "input": "History: [np.float64(6.703), np.float64(7.323), np.float64(5.724)]",
+          "output": "Actual: 5.269",
+          "metadata_time_index": 166,
+          "predict_moving_average": "Pred: 6.583",
+          "predict_naive": "Pred: 5.724",
+          "eval_moving_average_mae": 1.314,
+          "eval_naive_mae": 0.45500000000000007
+        },
+        {
+          "input": "History: [np.float64(7.323), np.float64(5.724), np.float64(5.269)]",
+          "output": "Actual: 5.723",
+          "metadata_time_index": 167,
+          "predict_moving_average": "Pred: 6.105",
+          "predict_naive": "Pred: 5.269",
+          "eval_moving_average_mae": 0.38200000000000056,
+          "eval_naive_mae": 0.45399999999999974
+        },
+        {
+          "input": "History: [np.float64(5.724), np.float64(5.269), np.float64(5.723)]",
+          "output": "Actual: 3.243",
+          "metadata_time_index": 168,
+          "predict_moving_average": "Pred: 5.572",
+          "predict_naive": "Pred: 5.723",
+          "eval_moving_average_mae": 2.329,
+          "eval_naive_mae": 2.48
+        },
+        {
+          "input": "History: [np.float64(5.269), np.float64(5.723), np.float64(3.243)]",
+          "output": "Actual: 2.706",
+          "metadata_time_index": 169,
+          "predict_moving_average": "Pred: 4.745",
+          "predict_naive": "Pred: 3.243",
+          "eval_moving_average_mae": 2.039,
+          "eval_naive_mae": 0.5369999999999999
+        },
+        {
+          "input": "History: [np.float64(5.723), np.float64(3.243), np.float64(2.706)]",
+          "output": "Actual: 2.855",
+          "metadata_time_index": 170,
+          "predict_moving_average": "Pred: 3.891",
+          "predict_naive": "Pred: 2.706",
+          "eval_moving_average_mae": 1.036,
+          "eval_naive_mae": 0.14900000000000002
+        },
+        {
+          "input": "History: [np.float64(3.243), np.float64(2.706), np.float64(2.855)]",
+          "output": "Actual: 3.513",
+          "metadata_time_index": 171,
+          "predict_moving_average": "Pred: 2.935",
+          "predict_naive": "Pred: 2.855",
+          "eval_moving_average_mae": 0.5779999999999998,
+          "eval_naive_mae": 0.6579999999999999
+        },
+        {
+          "input": "History: [np.float64(2.706), np.float64(2.855), np.float64(3.513)]",
+          "output": "Actual: 5.1",
+          "metadata_time_index": 172,
+          "predict_moving_average": "Pred: 3.025",
+          "predict_naive": "Pred: 3.513",
+          "eval_moving_average_mae": 2.0749999999999997,
+          "eval_naive_mae": 1.5869999999999997
+        },
+        {
+          "input": "History: [np.float64(2.855), np.float64(3.513), np.float64(5.1)]",
+          "output": "Actual: 6.582",
+          "metadata_time_index": 173,
+          "predict_moving_average": "Pred: 3.823",
+          "predict_naive": "Pred: 5.1",
+          "eval_moving_average_mae": 2.759,
+          "eval_naive_mae": 1.4820000000000002
+        },
+        {
+          "input": "History: [np.float64(3.513), np.float64(5.1), np.float64(6.582)]",
+          "output": "Actual: 7.733",
+          "metadata_time_index": 174,
+          "predict_moving_average": "Pred: 5.065",
+          "predict_naive": "Pred: 6.582",
+          "eval_moving_average_mae": 2.6679999999999993,
+          "eval_naive_mae": 1.1509999999999998
+        },
+        {
+          "input": "History: [np.float64(5.1), np.float64(6.582), np.float64(7.733)]",
+          "output": "Actual: 9.577",
+          "metadata_time_index": 175,
+          "predict_moving_average": "Pred: 6.472",
+          "predict_naive": "Pred: 7.733",
+          "eval_moving_average_mae": 3.1049999999999995,
+          "eval_naive_mae": 1.8440000000000003
+        },
+        {
+          "input": "History: [np.float64(6.582), np.float64(7.733), np.float64(9.577)]",
+          "output": "Actual: 10.056",
+          "metadata_time_index": 176,
+          "predict_moving_average": "Pred: 7.964",
+          "predict_naive": "Pred: 9.577",
+          "eval_moving_average_mae": 2.0919999999999987,
+          "eval_naive_mae": 0.4789999999999992
+        },
+        {
+          "input": "History: [np.float64(7.733), np.float64(9.577), np.float64(10.056)]",
+          "output": "Actual: 12.712",
+          "metadata_time_index": 177,
+          "predict_moving_average": "Pred: 9.122",
+          "predict_naive": "Pred: 10.056",
+          "eval_moving_average_mae": 3.59,
+          "eval_naive_mae": 2.6560000000000006
+        },
+        {
+          "input": "History: [np.float64(9.577), np.float64(10.056), np.float64(12.712)]",
+          "output": "Actual: 12.058",
+          "metadata_time_index": 178,
+          "predict_moving_average": "Pred: 10.782",
+          "predict_naive": "Pred: 12.712",
+          "eval_moving_average_mae": 1.2759999999999998,
+          "eval_naive_mae": 0.6539999999999999
+        },
+        {
+          "input": "History: [np.float64(10.056), np.float64(12.712), np.float64(12.058)]",
+          "output": "Actual: 15.892",
+          "metadata_time_index": 179,
+          "predict_moving_average": "Pred: 11.609",
+          "predict_naive": "Pred: 12.058",
+          "eval_moving_average_mae": 4.2829999999999995,
+          "eval_naive_mae": 3.8339999999999996
+        },
+        {
+          "input": "History: [np.float64(12.712), np.float64(12.058), np.float64(15.892)]",
+          "output": "Actual: 14.381",
+          "metadata_time_index": 180,
+          "predict_moving_average": "Pred: 13.554",
+          "predict_naive": "Pred: 15.892",
+          "eval_moving_average_mae": 0.827,
+          "eval_naive_mae": 1.5109999999999992
+        },
+        {
+          "input": "History: [np.float64(12.058), np.float64(15.892), np.float64(14.381)]",
+          "output": "Actual: 13.183",
+          "metadata_time_index": 181,
+          "predict_moving_average": "Pred: 14.11",
+          "predict_naive": "Pred: 14.381",
+          "eval_moving_average_mae": 0.9269999999999996,
+          "eval_naive_mae": 1.1980000000000004
+        },
+        {
+          "input": "History: [np.float64(15.892), np.float64(14.381), np.float64(13.183)]",
+          "output": "Actual: 12.941",
+          "metadata_time_index": 182,
+          "predict_moving_average": "Pred: 14.485",
+          "predict_naive": "Pred: 13.183",
+          "eval_moving_average_mae": 1.5439999999999987,
+          "eval_naive_mae": 0.2419999999999991
+        },
+        {
+          "input": "History: [np.float64(14.381), np.float64(13.183), np.float64(12.941)]",
+          "output": "Actual: 14.157",
+          "metadata_time_index": 183,
+          "predict_moving_average": "Pred: 13.501",
+          "predict_naive": "Pred: 12.941",
+          "eval_moving_average_mae": 0.6560000000000006,
+          "eval_naive_mae": 1.2159999999999993
+        },
+        {
+          "input": "History: [np.float64(13.183), np.float64(12.941), np.float64(14.157)]",
+          "output": "Actual: 12.829",
+          "metadata_time_index": 184,
+          "predict_moving_average": "Pred: 13.427",
+          "predict_naive": "Pred: 14.157",
+          "eval_moving_average_mae": 0.597999999999999,
+          "eval_naive_mae": 1.3279999999999994
+        },
+        {
+          "input": "History: [np.float64(12.941), np.float64(14.157), np.float64(12.829)]",
+          "output": "Actual: 12.903",
+          "metadata_time_index": 185,
+          "predict_moving_average": "Pred: 13.309",
+          "predict_naive": "Pred: 12.829",
+          "eval_moving_average_mae": 0.4059999999999988,
+          "eval_naive_mae": 0.07399999999999984
+        },
+        {
+          "input": "History: [np.float64(14.157), np.float64(12.829), np.float64(12.903)]",
+          "output": "Actual: 11.614",
+          "metadata_time_index": 186,
+          "predict_moving_average": "Pred: 13.296",
+          "predict_naive": "Pred: 12.903",
+          "eval_moving_average_mae": 1.6819999999999986,
+          "eval_naive_mae": 1.2889999999999997
+        },
+        {
+          "input": "History: [np.float64(12.829), np.float64(12.903), np.float64(11.614)]",
+          "output": "Actual: 9.904",
+          "metadata_time_index": 187,
+          "predict_moving_average": "Pred: 12.449",
+          "predict_naive": "Pred: 11.614",
+          "eval_moving_average_mae": 2.545,
+          "eval_naive_mae": 1.7100000000000009
+        },
+        {
+          "input": "History: [np.float64(12.903), np.float64(11.614), np.float64(9.904)]",
+          "output": "Actual: 7.927",
+          "metadata_time_index": 188,
+          "predict_moving_average": "Pred: 11.474",
+          "predict_naive": "Pred: 9.904",
+          "eval_moving_average_mae": 3.5470000000000006,
+          "eval_naive_mae": 1.9770000000000003
+        },
+        {
+          "input": "History: [np.float64(11.614), np.float64(9.904), np.float64(7.927)]",
+          "output": "Actual: 6.095",
+          "metadata_time_index": 189,
+          "predict_moving_average": "Pred: 9.815",
+          "predict_naive": "Pred: 7.927",
+          "eval_moving_average_mae": 3.7199999999999998,
+          "eval_naive_mae": 1.8319999999999999
+        },
+        {
+          "input": "History: [np.float64(9.904), np.float64(7.927), np.float64(6.095)]",
+          "output": "Actual: 6.115",
+          "metadata_time_index": 190,
+          "predict_moving_average": "Pred: 7.975",
+          "predict_naive": "Pred: 6.095",
+          "eval_moving_average_mae": 1.8599999999999994,
+          "eval_naive_mae": 0.020000000000000462
+        },
+        {
+          "input": "History: [np.float64(7.927), np.float64(6.095), np.float64(6.115)]",
+          "output": "Actual: 6.554",
+          "metadata_time_index": 191,
+          "predict_moving_average": "Pred: 6.712",
+          "predict_naive": "Pred: 6.115",
+          "eval_moving_average_mae": 0.15799999999999947,
+          "eval_naive_mae": 0.43900000000000006
+        },
+        {
+          "input": "History: [np.float64(6.095), np.float64(6.115), np.float64(6.554)]",
+          "output": "Actual: 5.29",
+          "metadata_time_index": 192,
+          "predict_moving_average": "Pred: 6.254",
+          "predict_naive": "Pred: 6.554",
+          "eval_moving_average_mae": 0.9639999999999995,
+          "eval_naive_mae": 1.2640000000000002
+        },
+        {
+          "input": "History: [np.float64(6.115), np.float64(6.554), np.float64(5.29)]",
+          "output": "Actual: 3.493",
+          "metadata_time_index": 193,
+          "predict_moving_average": "Pred: 5.986",
+          "predict_naive": "Pred: 5.29",
+          "eval_moving_average_mae": 2.493,
+          "eval_naive_mae": 1.7970000000000002
+        },
+        {
+          "input": "History: [np.float64(6.554), np.float64(5.29), np.float64(3.493)]",
+          "output": "Actual: 4.883",
+          "metadata_time_index": 194,
+          "predict_moving_average": "Pred: 5.112",
+          "predict_naive": "Pred: 3.493",
+          "eval_moving_average_mae": 0.2290000000000001,
+          "eval_naive_mae": 1.3900000000000001
+        },
+        {
+          "input": "History: [np.float64(5.29), np.float64(3.493), np.float64(4.883)]",
+          "output": "Actual: 5.38",
+          "metadata_time_index": 195,
+          "predict_moving_average": "Pred: 4.555",
+          "predict_naive": "Pred: 4.883",
+          "eval_moving_average_mae": 0.8250000000000002,
+          "eval_naive_mae": 0.4969999999999999
+        },
+        {
+          "input": "History: [np.float64(3.493), np.float64(4.883), np.float64(5.38)]",
+          "output": "Actual: 4.695",
+          "metadata_time_index": 196,
+          "predict_moving_average": "Pred: 4.585",
+          "predict_naive": "Pred: 5.38",
+          "eval_moving_average_mae": 0.11000000000000032,
+          "eval_naive_mae": 0.6849999999999996
+        },
+        {
+          "input": "History: [np.float64(4.883), np.float64(5.38), np.float64(4.695)]",
+          "output": "Actual: 6.581",
+          "metadata_time_index": 197,
+          "predict_moving_average": "Pred: 4.986",
+          "predict_naive": "Pred: 4.695",
+          "eval_moving_average_mae": 1.5950000000000006,
+          "eval_naive_mae": 1.8860000000000001
+        },
+        {
+          "input": "History: [np.float64(5.38), np.float64(4.695), np.float64(6.581)]",
+          "output": "Actual: 7.549",
+          "metadata_time_index": 198,
+          "predict_moving_average": "Pred: 5.552",
+          "predict_naive": "Pred: 6.581",
+          "eval_moving_average_mae": 1.9970000000000008,
+          "eval_naive_mae": 0.968
+        },
+        {
+          "input": "History: [np.float64(4.695), np.float64(6.581), np.float64(7.549)]",
+          "output": "Actual: 7.564",
+          "metadata_time_index": 199,
+          "predict_moving_average": "Pred: 6.275",
+          "predict_naive": "Pred: 7.549",
+          "eval_moving_average_mae": 1.2889999999999997,
+          "eval_naive_mae": 0.01499999999999968
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "metrics_agg": {
+    "moving_average_MSE": 4.227664609137055,
+    "moving_average_RMSE": 2.0561285487870293,
+    "moving_average_MAE": 1.7696243654822335,
+    "naive_MSE": 2.605181979695432,
+    "naive_RMSE": 1.6140576134994165,
+    "naive_MAE": 1.3182741116751266,
+    "paired_t_test_p_value": 1.1979844926063486e-11,
+    "wilcoxon_signed_rank_p_value": 1.8650965708342697e-10
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_v1",
+      "examples": [
+        {
+          "input": "History: [np.float64(0.497), np.float64(1.155), np.float64(3.156)]",
+          "output": "Actual: 5.096",
+          "metadata_time_index": 3,
+          "predict_moving_average": "Pred: 1.603",
+          "predict_naive": "Pred: 3.156",
+          "eval_moving_average_mae": 3.4930000000000003,
+          "eval_naive_mae": 1.94
+        },
+        {
+          "input": "History: [np.float64(1.155), np.float64(3.156), np.float64(5.096)]",
+          "output": "Actual: 4.187",
+          "metadata_time_index": 4,
+          "predict_moving_average": "Pred: 3.136",
+          "predict_naive": "Pred: 5.096",
+          "eval_moving_average_mae": 1.0510000000000002,
+          "eval_naive_mae": 0.9089999999999998
+        },
+        {
+          "input": "History: [np.float64(3.156), np.float64(5.096), np.float64(4.187)]",
+          "output": "Actual: 4.771",
+          "metadata_time_index": 5,
+          "predict_moving_average": "Pred: 4.147",
+          "predict_naive": "Pred: 4.187",
+          "eval_moving_average_mae": 0.6239999999999997,
+          "eval_naive_mae": 0.5839999999999996
+        }
+      ]
+    }
+  ]
+}

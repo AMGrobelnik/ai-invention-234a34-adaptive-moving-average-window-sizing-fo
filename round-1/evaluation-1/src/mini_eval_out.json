@@ -1,0 +1,59 @@
+{
+  "metrics_agg": {
+    "mean_naive_mse": 2.0701670811375923,
+    "mean_moving_average_mse": 1.703241202747474,
+    "improvement_percentage": 17.724457206057316
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series",
+      "examples": [
+        {
+          "input": "Series ID: synth_0 (length 150)",
+          "output": "Actual test mean: 0.8156",
+          "metadata_fold": 0,
+          "predict_naive": "-1.0138935503279587",
+          "predict_moving_average": "-0.694119363361951",
+          "eval_naive_mse": 4.592753136844422,
+          "eval_moving_average_mse": 3.5249490690835197
+        },
+        {
+          "input": "Series ID: synth_1 (length 150)",
+          "output": "Actual test mean: 0.1416",
+          "metadata_fold": 0,
+          "predict_naive": "0.8426443298533984",
+          "predict_moving_average": "0.9841374601942922",
+          "eval_naive_mse": 0.9645034778063526,
+          "eval_moving_average_mse": 1.1829103099479379
+        },
+        {
+          "input": "Series ID: synth_2 (length 150)",
+          "output": "Actual test mean: 0.3382",
+          "metadata_fold": 0,
+          "predict_naive": "1.0646750510782925",
+          "predict_moving_average": "1.0710239287468997",
+          "eval_naive_mse": 1.0510500097252071,
+          "eval_moving_average_mse": 1.0603143311548617
+        },
+        {
+          "input": "Series ID: synth_3 (length 150)",
+          "output": "Actual test mean: 0.2909",
+          "metadata_fold": 0,
+          "predict_naive": "0.27294793958939556",
+          "predict_moving_average": "0.20743065714501255",
+          "eval_naive_mse": 0.4223123364189567,
+          "eval_moving_average_mse": 0.4289625756986846
+        },
+        {
+          "input": "Series ID: synth_4 (length 150)",
+          "output": "Actual test mean: 0.5717",
+          "metadata_fold": 0,
+          "predict_naive": "0.4411489670154922",
+          "predict_moving_average": "-0.19643103297923767",
+          "eval_naive_mse": 1.0015881736687264,
+          "eval_moving_average_mse": 1.5746224446264014
+        }
+      ]
+    }
+  ]
+}
