@@ -1,0 +1,30 @@
+\begin{thebibliography}{4}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Box and Jenkins(1970)]{box1970time}
+George~EP Box and Gwilym~M Jenkins.
+\newblock \emph{Time Series Analysis: Forecasting and Control}.
+\newblock Holden-Day, 1970.
+
+\bibitem[Chatfield(2003)]{chatfield2003analysis}
+Chris Chatfield.
+\newblock \emph{The Analysis of Time Series: An Introduction}.
+\newblock Chapman and Hall/CRC, 2003.
+
+\bibitem[Clemen(1989)]{clemen1989combining}
+Robert~T Clemen.
+\newblock Combining forecasts: A review and annotated bibliography.
+\newblock \emph{International Journal of Forecasting}, 5\penalty0 (4):\penalty0
+  559--583, 1989.
+
+\bibitem[Makridakis and Hibon(2000)]{makridakis2000m4}
+Spyros Makridakis and Michele Hibon.
+\newblock The m3-competition: results, conclusions and implications.
+\newblock \emph{International Journal of Forecasting}, 16\penalty0
+  (4):\penalty0 451--476, 2000.
+
+\end{thebibliography}
